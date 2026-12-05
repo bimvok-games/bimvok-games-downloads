@@ -2,7 +2,7 @@
 
 **Do more with less** / **Faire mieux avec moins**
 
-- [Bimvok Games Launcher](https://github.com/bimvok-games/bimvok-games-downloads/releases/tag/launcher-v0.1.0) installe et lance les jeux. Téléchargez `bimvok-games-launcher_0.1.0_all.deb`, puis installez-le avec `sudo apt install ./bimvok-games-launcher_0.1.0_all.deb` depuis le dossier de téléchargement.
+- [Bimvok Games Launcher](https://github.com/bimvok-games/bimvok-games-downloads/releases/tag/launcher-v0.1.1) installe et lance les jeux. Téléchargez `bimvok-games-launcher_0.1.1_all.deb`, puis installez-le avec `sudo apt install ./bimvok-games-launcher_0.1.1_all.deb` depuis le dossier de téléchargement.
 - [Bimvok Games Store](https://github.com/bimvok-games/bimvok-games-downloads/releases/latest) présente le même catalogue avec les aperçus des jeux.
 
 Les deux applications sélectionnent le paquet adapté à votre système.
