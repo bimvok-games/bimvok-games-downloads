@@ -2,6 +2,9 @@
 
 **Do more with less** / **Faire mieux avec moins**
 
-Téléchargez Bimvok Games Store depuis les [versions publiées](https://github.com/bimvok-games/bimvok-games-downloads/releases). Après installation du Store, choisissez un jeu dans le catalogue. Le Store sélectionne le paquet adapté à votre système.
+- [Bimvok Games Launcher](https://github.com/bimvok-games/bimvok-games-downloads/releases/tag/launcher-v0.1.0) installe et lance les jeux. Téléchargez `bimvok-games-launcher_0.1.0_all.deb`, puis installez-le avec `sudo apt install ./bimvok-games-launcher_0.1.0_all.deb` depuis le dossier de téléchargement.
+- [Bimvok Games Store](https://github.com/bimvok-games/bimvok-games-downloads/releases/latest) présente le même catalogue avec les aperçus des jeux.
+
+Les deux applications sélectionnent le paquet adapté à votre système.
 
 Les paquets ciblent les systèmes Linux Debian et dérivés. Les jeux sont fournis pour `i386` et `amd64`. Le téléchargement, l’installation et l’utilisation sont gratuits. Les notes de chaque version indiquent les environnements testés.
