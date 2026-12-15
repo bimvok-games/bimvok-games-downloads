@@ -1,0 +1,28 @@
+Acquire-By-Hash: yes
+Architectures: amd64 i386
+Codename: bimvok-games
+Components: main
+Date: Tue, 15 Dec 2026 18:29:36 +0000
+Label: Bimvok Games
+Origin: Bimvok Games
+Suite: stable
+MD5Sum:
+ 997df889cc8464710859c4fdd7697aa3            15631 main/binary-amd64/Packages
+ c27679c7f676237bc4266a497ebfe237             5472 main/binary-amd64/Packages.gz
+ 0d8fdd8600790fa570863a7a54a11c16            15632 main/binary-i386/Packages
+ ba002e8e9c78bbd262235df672f449a7             5489 main/binary-i386/Packages.gz
+SHA1:
+ e3fd5a2378f1b3b2066c53b3285c6542eda2b84c            15631 main/binary-amd64/Packages
+ fdb92512cd1621a9203f3515e4c2bfb2d1aec956             5472 main/binary-amd64/Packages.gz
+ d12b9665081000a81cbce922adb3db172ce981df            15632 main/binary-i386/Packages
+ 5454c241e7a450eababf9106bc971d002236f055             5489 main/binary-i386/Packages.gz
+SHA256:
+ 78be2903b1e2eb7503be0fd2411064ae511a6bf9daba9276c95645eff05d1737            15631 main/binary-amd64/Packages
+ b9e030e70841dce9cee00d70635f878c0ead54b6a1058d2582795db00c5c3c80             5472 main/binary-amd64/Packages.gz
+ 39b45579c6a272e4f364401f736afd097198b16a0e8ecd9a98133a8bc08613f0            15632 main/binary-i386/Packages
+ 71be3cdc884a69e0d029291741fe22fc285dfe86979517d6995a6cdaad23c990             5489 main/binary-i386/Packages.gz
+SHA512:
+ 32dbefd1dd135fc3f01af9279f5f0afb83508c454fd44709cbde337a53b1391a8ef174ae27b98688bcda56c221cf13e90d237096105c3e0802456528bc07856d            15631 main/binary-amd64/Packages
+ d21252ce2098a21f58b0ed4a1d21571d297ded475dc990ef5b0bc61a415f7f5d73567b6ce42df82ecda3fc6e74edcda4d51918eb4150252006e47e6866535914             5472 main/binary-amd64/Packages.gz
+ d00ea964dc8a624e233a63e4f5fc0ff3badf72a41504d452fadb91293cfe7cecbce681ab8707b33abab2f2c92675ea365893c42d72aa9f72d78202d01f3db558            15632 main/binary-i386/Packages
+ 65874a7d622c6caa96d9aa68036cc43eb2ae374f6d0da68baec3e671de62a305eea56b1f73f3f6d10c1e98a5c04fb64f770e7183ab462eea6df693b91706a7a5             5489 main/binary-i386/Packages.gz

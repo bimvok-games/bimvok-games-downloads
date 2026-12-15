@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dépôt APT Bimvok Games</title>
+<h1>Dépôt APT Bimvok Games</h1>
+<h2>Première installation sur Debian ou un dérivé compatible</h2>
+<pre>sudo apt update &amp;&amp; sudo apt install -y ca-certificates curl
+curl -fLO https://bimvok-games.github.io/bimvok-games-downloads/bimvok-games-archive-keyring.deb &amp;&amp;
+  echo 'ba9ffb228b40bd900e380133ce406cd0f6d5b0da611922509b64da1996c6fc45  bimvok-games-archive-keyring.deb' | sha256sum -c - &amp;&amp;
+  sudo apt install ./bimvok-games-archive-keyring.deb &amp;&amp;
+  sudo apt update &amp;&amp;
+  sudo apt install bimvok-games-launcher</pre>
+<p>Empreinte de la clé de signature <code>564CE53BC179E28DAB0C29AA9AF537C0F8285FAA</code>.</p>
+<h2>Mises à jour du Launcher et des jeux installés</h2>
+<pre>sudo apt update &amp;&amp; sudo apt upgrade</pre>
+</html>
