@@ -2,27 +2,27 @@ Acquire-By-Hash: yes
 Architectures: amd64 i386
 Codename: bimvok-games
 Components: main
-Date: Tue, 15 Dec 2026 20:42:20 +0000
+Date: Wed, 16 Dec 2026 08:55:12 +0000
 Label: Bimvok Games
 Origin: Bimvok Games
 Suite: stable
 MD5Sum:
- 07d73bd34935d608cebce4c17deb8aa2            16383 main/binary-amd64/Packages
- f446bbb485276e2be56d8aec188c2d17             5718 main/binary-amd64/Packages.gz
- 51f80ff9cc24382d1e208da3cd43c346            16386 main/binary-i386/Packages
- 39f76b839a86712122990cdc47eb44f1             5718 main/binary-i386/Packages.gz
+ fbbcd66ddc0d0731ff400e88a47aaad3            16375 main/binary-amd64/Packages
+ dac5728bd4c3ff0d9e8612f648f72f91             5705 main/binary-amd64/Packages.gz
+ 52c9cb0e475bc15455b088222edb242a            16378 main/binary-i386/Packages
+ d24f713161fc073bef7e702c5eedd848             5699 main/binary-i386/Packages.gz
 SHA1:
- ef298ff56390559cf8e4253b9f47815f87239570            16383 main/binary-amd64/Packages
- fcf79dfb833ff905867f6e53569f4eefd5fb8abc             5718 main/binary-amd64/Packages.gz
- 9a40d89674b53d021bde3acbae47d2b638adb0f4            16386 main/binary-i386/Packages
- 1e645b8414eb736b74903a7f7004f9fc836e46da             5718 main/binary-i386/Packages.gz
+ 24b0ed7e09e81c3636a29adb05641986b73c7392            16375 main/binary-amd64/Packages
+ 353e42316f31b4d3f50dd91bbdede24819360c80             5705 main/binary-amd64/Packages.gz
+ 9600d30d83ca34d728d5dcbcc184c8933039cb58            16378 main/binary-i386/Packages
+ 6c8327cf5df4b42817144cc84b7a3878e0f417b7             5699 main/binary-i386/Packages.gz
 SHA256:
- 8c8661c887e287c321021fd718880256668cc04a2ee7c955ae31bb51464d6022            16383 main/binary-amd64/Packages
- af6ad026d66cb1b507a8117acc2e053606781dc079db5b9a0ea18767d657ee9f             5718 main/binary-amd64/Packages.gz
- 1c214045cfd23ec9455b95fd9235337aa04951f7ea4d7603df22ab2a17f19a54            16386 main/binary-i386/Packages
- 9a65f67206d521fa02ad95dfcf233b809c9b47f8b858f883c79d44d1094f13b7             5718 main/binary-i386/Packages.gz
+ 258df481c738d21f5129c4c385c09ebbcb4666861157a9498c2b2fd62282dd94            16375 main/binary-amd64/Packages
+ 94c49c16ad3cbf7447e9b9deb97a2fc0366ee3b60583fd4484c8624675f4bd2d             5705 main/binary-amd64/Packages.gz
+ b3ef3bef61a901c131910d793294133b8e0e49080135d4b4b59388ff8f94d392            16378 main/binary-i386/Packages
+ 0526dcd7ff9874045cb766ec5f7dd32a4beb3ef40034571dc5a873dfa9f42ab8             5699 main/binary-i386/Packages.gz
 SHA512:
- 212f7ba041cd42f674c83c6fab11159863099eb9044ca8fb54b9eccb0e03e34deff9497ccec3a609af982d70cdce991b587b94ca8f5451780cd83de71d8c0827            16383 main/binary-amd64/Packages
- d44a8f6edf3ff25a1ae3f0121d6a72345dfedb5da1fab062d90ee978caf8448bba6a945e4049c041efc98d3c5a59723739326c5ba3a60bc225de2fd0fa4fc33e             5718 main/binary-amd64/Packages.gz
- 72825cf89bddd7562cb7c745fcaae9e03c2beb162ec354d0f287f72697bf59a9d9703de5a9923d06480befdf555d8c3f271099495bd8900ab973c14ee285622c            16386 main/binary-i386/Packages
- 155b62c32f1f0ed86afda4e215ffa07ac3fa1136a62d2c8c161e9361dc296121e921c2bb0111c13cfdb70f4dfd2a2b56556517b53f7528616e3d65f3178c8293             5718 main/binary-i386/Packages.gz
+ 21b2f7790e8b3c056978d31250d5e3144c25e7d979a9b8375a932c0091003c6d388d801b2c7aaa4d8fa9b51fcd7838eaca57c3c4be4a63854a6db632ca596457            16375 main/binary-amd64/Packages
+ 3655cb4dd50886f969ff7d3d75636c569b736d0744b7614502f28810012644d2164687b5943c4acb10819e1767f1dc816eb3f90d7e07afd5fb81919e820898f6             5705 main/binary-amd64/Packages.gz
+ 8a00c26c8a0787ba1a3c1707cfca8a55008dc3a83f1871342e48f86aae7adf4d8cb96f1732abdda2149328d2b9924f109bc9c9dbfd0ca785be256e56452cb5cf            16378 main/binary-i386/Packages
+ 0146305bb336a6b79609e13a360057af9b5b1c9885aa18c0e327fdc2c22ea7e45b4989f88768322e6779f019283cb53cac3129be4133451ac86d3127dd734086             5699 main/binary-i386/Packages.gz

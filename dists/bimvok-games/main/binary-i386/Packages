@@ -122,18 +122,18 @@ Description: Jump, jump, jump ! — Bimvok Games
 
 Package: bimvok-games-launcher
 Architecture: all
-Version: 0.1.8-1
+Version: 0.1.9
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 2568
+Installed-Size: 2636
 Depends: python3 (>= 3.8), python3-gi, gir1.2-gtk-3.0, ca-certificates, apt, dpkg, sudo
-Filename: pool/main/bimvok-games-launcher_0.1.8-1_all.deb
-Size: 2563184
-MD5sum: cb3db725152e961c313a55553b00512c
-SHA1: a8aaaf0aa2598d5914096387f0a72e3e488415fa
-SHA256: f591a67ec302b7fe596590975422b53965345998315ba0ba9edb67190a62e7ed
-SHA512: 9a3fada3bc0d59e6511e0080ad467d65305d497f04859d9378ff6ddfadf7d5108546f1f88a778b5b0d4765c03b10025004c1ed4ee5a8d52786b61a1d39d73aca
+Filename: pool/main/bimvok-games-launcher_0.1.9_all.deb
+Size: 2575828
+MD5sum: 8288e386df80ff65ec619b69358ca9b3
+SHA1: d109b16d8a460526e9297d7b33443f909b21ab09
+SHA256: b02f747dc5710b47a0f18ada6a93faba8eadbee84540a6ff250249fd4d0dc1de
+SHA512: 159d154b177dc72852c8337f8375043a6ea3797462d3725ef9f4ed4cdd08f50f636ac67dcf87b913336cd8efe1cb160eece7b4e0b602ea7034df1d0bee914c72
 Description: Bimvok Games Launcher
  Download and install games from the Bimvok Games catalogue.
 
@@ -287,18 +287,18 @@ Description: Stick bridge — Bimvok Games
 
 Package: bimvok-games-store
 Architecture: all
-Version: 0.2.5-1
+Version: 0.2.6
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 2554
+Installed-Size: 2558
 Depends: python3 (>= 3.8), python3-gi, gir1.2-gtk-3.0, ca-certificates, apt, dpkg, sudo
-Filename: pool/main/bimvok-games-store_0.2.5-1_all.deb
-Size: 2561264
-MD5sum: 2eaf3f27d336e8f4ad439566db587748
-SHA1: 90fd736297c53fc61f8e1b22924e2703d250f02c
-SHA256: 08da0f44b348b7d942f04b5110d871d86f2a9e7ed48960f6a78004379a187821
-SHA512: 29eda8b65b83d334a236dd517a42bf22e415cea161b4dcaf175908dd315960d56c9a4997b8732c3303353ba5772a1c325e79d20eac59debd7b4d6f308b7e43a5
+Filename: pool/main/bimvok-games-store_0.2.6_all.deb
+Size: 2562016
+MD5sum: 6977176a42981cb5a1759633b9f10092
+SHA1: 9936fd94c6a772d741d347a7f08146232d5def30
+SHA256: 435a0fc7a66ad205ae46bcb5433d8614de570c0c569294a6cdac1e3fc03a673d
+SHA512: 1623612684ff8ba0fc124bb1b5670156103ce781c0312234fb38c779707079f80163c7736dd95a6780bb496b88a904d3e7af6ac3b1cfa1387f4ef6369eb65246
 Description: Bimvok Games Store
  Download and install games from the Bimvok Games catalogue.
 
