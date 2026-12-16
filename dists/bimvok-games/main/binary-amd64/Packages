@@ -268,22 +268,22 @@ Description: Stack tower
 
 Package: bimvok-games-stick-bridge
 Architecture: amd64
-Version: 0.1.4-1
+Version: 0.1.5
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 974
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libstdc++6 (>= 11)
+Installed-Size: 1029
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.10), libsdl2-ttf-2.0-0 (>= 2.0.14), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
 Conflicts: bimvok-games-pont-de-poche
 Replaces: bimvok-games-pont-de-poche
-Filename: pool/main/bimvok-games-stick-bridge_0.1.4-1_amd64.deb
-Size: 389644
-MD5sum: 536bd1984841df49e3221f99e69402f5
-SHA1: 5f38cfc2f5c088d3cdf4ecebd59b4cb916c3f1cf
-SHA256: 3a12fd9db88718917c085e6f0ce556c1719ea1339655e2891b85d7ebb6a22cdb
-SHA512: b76bbbaa9f590dcda31bcf588c1c30d7cac43fedfba9750dd77bf1a004272a8957b3abcbd1c66e3f72c9a7145210d269030061404547972ea5a3c9da7de58403
+Filename: pool/main/bimvok-games-stick-bridge_0.1.5_amd64.deb
+Size: 404716
+MD5sum: 914fa871b851551a75c57eb92df2c900
+SHA1: 46d47eb1ca6d61854c316b8c8f134f01e4b63962
+SHA256: 2ab5213c315a40b25f27f625146c731285b2a0f93568725309b1f9b2b4321eef
+SHA512: 6e4f8360d20b84a2ba4115f46f6117fd90582015cc0d439401aad20dbf6b77248ed26b40d8039c8000376ee83b734b23fafe8a579b679bdf882a085502e88c45
 Description: Stick bridge — Bimvok Games
- Mesurez votre pont, franchissez des ravins de plus en plus larges et visez le centre pour battre votre record.
+ Mesurez votre pont, franchissez des ravins aux écarts variés et visez le centre pour battre votre record.
 
 Package: bimvok-games-store
 Architecture: all
