@@ -122,18 +122,18 @@ Description: Jump, jump, jump ! — Bimvok Games
 
 Package: bimvok-games-launcher
 Architecture: all
-Version: 0.1.9
+Version: 0.1.10
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 2636
+Installed-Size: 2693
 Depends: python3 (>= 3.8), python3-gi, gir1.2-gtk-3.0, ca-certificates, apt, dpkg, sudo
-Filename: pool/main/bimvok-games-launcher_0.1.9_all.deb
-Size: 2575828
-MD5sum: 8288e386df80ff65ec619b69358ca9b3
-SHA1: d109b16d8a460526e9297d7b33443f909b21ab09
-SHA256: b02f747dc5710b47a0f18ada6a93faba8eadbee84540a6ff250249fd4d0dc1de
-SHA512: 159d154b177dc72852c8337f8375043a6ea3797462d3725ef9f4ed4cdd08f50f636ac67dcf87b913336cd8efe1cb160eece7b4e0b602ea7034df1d0bee914c72
+Filename: pool/main/bimvok-games-launcher_0.1.10_all.deb
+Size: 2630352
+MD5sum: e4dada99e6bf683c97e6eb4ebeed9b28
+SHA1: 2d7b96862403552dc8b605e68ac8183f2fead604
+SHA256: 78f5b911fe18e6d1c4ae07b6160d933b51d243225b33d4d782b8b4e63bd7a104
+SHA512: 9e77f77f9b413ecd5b548d09fb04374b1a95116764eab622f26d597616d4a7054ab2d8fe240c62b64553d44229ad48a2cb8a0af4a772a31cd765a9cafdee3e25
 Description: Bimvok Games Launcher
  Download and install games from the Bimvok Games catalogue.
 
@@ -335,6 +335,23 @@ SHA256: 945fcd88d9efdeb8e6fc30520ea87bccbab4ec2844713567d7ef5f295bbd7680
 SHA512: 1f7e1dc2c82c4d4a02a5bdf27786eeaab7bb218406e4cd92cf6853a7b5c7c24e4971105555a238ff4fa313d342676057bdb323c3f94dd2b1005e09f89112bc49
 Description: Tennis Highscore — Bimvok Games
  Placez-vous sur le point de chute et enchaînez les renvois sur terre battue.
+
+Package: bimvok-games-wizard-survivor
+Architecture: i386
+Version: 0.1.0
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1633
+Depends: libc6 (>= 2.35), libgcc-s1 (>= 4.2), libpng16-16t64 (>= 1.6.46), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 13.1)
+Filename: pool/main/bimvok-games-wizard-survivor_0.1.0_i386.deb
+Size: 964896
+MD5sum: d1c033a303048786f71a2330dba2eb9e
+SHA1: 5283b0a15ee0ef6f2987a0d86fc999310b57eb85
+SHA256: 5b5bf19a9d23ee1ff17276e8a42c7c1fe858e062e8fbcd1a3564c65ba950bab6
+SHA512: 91f1b20d53e8a0084452406cc8fe55efb0f971daefcc7d3682afc27a4ba942b9ae55046fa370b612d3a08e18ba403893f070ad8faf3ed4bc9b4eb3c221967d74
+Description: Wizard Survivor — Bimvok Games
+ Explore un royaume magique avec les flèches et trouve des trésors.
 
 Package: bimvok-games-yams
 Architecture: i386
