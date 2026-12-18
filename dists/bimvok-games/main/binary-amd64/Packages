@@ -454,3 +454,20 @@ SHA256: 5c46ca58a79557e4d688b3680f9f3ae9898bad7ffa939bb68ba740eb111c5b19
 SHA512: 2f8f7c5181b06e1ef60f057c22e53dba9e11aa189a770e0a9b1f331f6fee797b4f116583e7be13763e7fa4da9120bb2e8f15871c9633fe205666e1e8acba9208
 Description: Bimvok Games Yam’s — Bimvok Games
  Yam’s à cinq dés en solo, à deux sur le même PC ou contre l’ordinateur.
+
+Package: bimvok-games-sokoban
+Architecture: amd64
+Version: 0.1.0
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1323
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
+Filename: pool/main/bimvok-games-sokoban_0.1.0_amd64.deb
+Size: 526428
+MD5sum: b59e7915cdad4baea2a2f0ae02429cf1
+SHA1: 0051d1eab9959ddfa99eb24ade0ac0d3fa0130b9
+SHA256: d1c284991c699c1afba08f1473bf977f973c249dc11e74bd04c560e360a97a3c
+SHA512: 739689126b9a5c708f58433269c4b736bb6b16bd160bc68c858a6b5bec804bdb96bddd0f4bc845ecfafcda1aac5b33d8ae4134973f8d3d53fa18f7d982fbeb68
+Description: Sokoban — Bimvok Games
+ Poussez les caisses à leur place dans des entrepôts de plus en plus difficiles.
