@@ -488,3 +488,22 @@ SHA256: 5c46ca58a79557e4d688b3680f9f3ae9898bad7ffa939bb68ba740eb111c5b19
 SHA512: 2f8f7c5181b06e1ef60f057c22e53dba9e11aa189a770e0a9b1f331f6fee797b4f116583e7be13763e7fa4da9120bb2e8f15871c9633fe205666e1e8acba9208
 Description: Bimvok Games Yam’s — Bimvok Games
  Yam’s à cinq dés en solo, à deux sur le même PC ou contre l’ordinateur.
+
+Package: bimvok-games-stick-bridge
+Architecture: amd64
+Version: 0.1.6
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1051
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.10), libsdl2-ttf-2.0-0 (>= 2.0.14), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
+Conflicts: bimvok-games-pont-de-poche
+Replaces: bimvok-games-pont-de-poche
+Filename: pool/main/bimvok-games-stick-bridge_0.1.6_amd64.deb
+Size: 423848
+MD5sum: fe9be4b95e30b6d93b5567d8c3c62ddd
+SHA1: fcabbbb2677c77fffbb5615423ef927bd00493d7
+SHA256: e750fc78a5b86200aefb0264593879e13112d5fc3213cb7a8f0a583ad1ab3c7c
+SHA512: d731f7ee5373a2d4d6caa9f7c53fc5633c9d7a0206c293cabcbf83df06aba32d88cbce62af7b2493f539328030380f7cf63e24c3ce9d98e65b6c3244b2e07f00
+Description: Stick bridge — Bimvok Games
+ Mesurez votre pont, franchissez des ravins aux écarts variés et visez le centre pour battre votre record.
