@@ -368,20 +368,20 @@ Description: Space Shoot ’Em Up — Bimvok Games
 
 Package: bimvok-games-stack-tower
 Architecture: amd64
-Version: 0.1.4-1
+Version: 0.1.5
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 868
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libstdc++6 (>= 11)
+Installed-Size: 1077
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 9), libsdl2-2.0-0 (>= 2.0.10), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0)
 Conflicts: bimvok-games-tour-des-brises
 Replaces: bimvok-games-tour-des-brises
-Filename: pool/main/bimvok-games-stack-tower_0.1.4-1_amd64.deb
-Size: 351348
-MD5sum: 5048b64e1bce133787513919a352d82a
-SHA1: 0b9933b197dcb63ce328324905927d2808265080
-SHA256: 5d7b312a6e9b3b185bc51ef6e6fd1f00fa3ab3f2f590e9a999e9005726f6237e
-SHA512: ae721f51db03132fef80d2760c07c10670068c9a0531ebc38d83a73f23eddfb20a6b7d0a79655b2b8ba89ad479a5c999b57b81a304e65330ea877f68aee044d9
+Filename: pool/main/bimvok-games-stack-tower_0.1.5_amd64.deb
+Size: 370460
+MD5sum: 891e98acd54aacf71417ed3ede1fb001
+SHA1: 08816df9787b030c836ace9543c38f67596d197d
+SHA256: a9e5b8178782a09abe63b869a693403e9ac348f5121f4dc71e7bfeb73225653c
+SHA512: c1df1ac2ce7bb6cf5040e7e7518dac6a1d4c198f000e862cfc2e4518bd780aeb2b8be97bad4a946af6ccfab12aff134d394eb66c2b7bbd7abb0528d9113d0714
 Description: Stack tower
  Jeu d’empilement en vue isométrique par Bimvok Games.
 
