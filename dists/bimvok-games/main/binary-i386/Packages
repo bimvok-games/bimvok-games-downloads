@@ -440,18 +440,18 @@ Description: Tennis Highscore — Bimvok Games
 
 Package: bimvok-games-wizard-survivor
 Architecture: i386
-Version: 0.1.0
+Version: 0.1.1
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 1633
+Installed-Size: 1639
 Depends: libc6 (>= 2.35), libgcc-s1 (>= 4.2), libpng16-16t64 (>= 1.6.46), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 13.1)
-Filename: pool/main/bimvok-games-wizard-survivor_0.1.0_i386.deb
-Size: 964896
-MD5sum: d1c033a303048786f71a2330dba2eb9e
-SHA1: 5283b0a15ee0ef6f2987a0d86fc999310b57eb85
-SHA256: 5b5bf19a9d23ee1ff17276e8a42c7c1fe858e062e8fbcd1a3564c65ba950bab6
-SHA512: 91f1b20d53e8a0084452406cc8fe55efb0f971daefcc7d3682afc27a4ba942b9ae55046fa370b612d3a08e18ba403893f070ad8faf3ed4bc9b4eb3c221967d74
+Filename: pool/main/bimvok-games-wizard-survivor_0.1.1_i386.deb
+Size: 966144
+MD5sum: 47ac69e5bdd1d642bf4b38285557e7d2
+SHA1: 1f91d835353077b5b237f095502ce6c10f4cc589
+SHA256: 2faf2e826cec4055198dccabef5655ec04a1d3f94300bd573987c18c0e2e51e9
+SHA512: 11b9dbe56d3682107a5259073b8a049a02204ae6f44a754414c4b1889f249e369f8c8b0d905c750deedb95149345a4073360cd795c7810473e10d9619e689946
 Description: Wizard Survivor — Bimvok Games
  Explore un royaume magique avec les flèches et trouve des trésors.
 
