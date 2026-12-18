@@ -137,20 +137,20 @@ Description: Duo de route — Bimvok Games
 
 Package: bimvok-games-jump-jump-jump
 Architecture: amd64
-Version: 0.1.9
+Version: 0.1.10
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 1927
+Installed-Size: 1937
 Depends: libc6 (>= 2.29), libgcc-s1 (>= 3.0), libsdl2-2.0-0 (>= 2.0.10), libsdl2-ttf-2.0-0 (>= 2.0.14), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
 Conflicts: bimvok-games-phare-des-nuages
 Replaces: bimvok-games-phare-des-nuages
-Filename: pool/main/bimvok-games-jump-jump-jump_0.1.9_amd64.deb
-Size: 739332
-MD5sum: 938883fbd4dd73d41f7ccd0ac4e9731e
-SHA1: 0e486db47fce1046e052e0f2e606b74b9481e7ed
-SHA256: 8b141dfce3008feede2b5d0196b166c0b79aaf2d6ef9d9037a711ec1fbf83caa
-SHA512: c149508a2b60a5abd0abd2b855720f82d23539a51ced080d7f16dc2972e697b1b39d14254f799486a027abb98105bf1ce22d08955e9789a30057098ee2724ee0
+Filename: pool/main/bimvok-games-jump-jump-jump_0.1.10_amd64.deb
+Size: 741452
+MD5sum: d9c7e791fb7155f1dc2f88b2cd24b724
+SHA1: a9df1e2cd4b969a2649d92a05954d88f6bacbf85
+SHA256: 87d36347212355b2544769553148e1c5b20a4449bf27940e2cfd17673c9ad073
+SHA512: 32efe193a0811ceb9c8cc1074462ee1cde03d011a82ba76e969c29a61272f3c54ff0ce84db43fee8ffe363ab1d2b1a2f6bd5da0bab5c9143c4d84685b2998ec3
 Description: Jump, jump, jump ! — Bimvok Games
  Grimpe de nuage en nuage avec des sauts automatiques, des trampolines et des jetpacks.
 
