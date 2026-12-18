@@ -65,6 +65,23 @@ SHA512: 665cfe176fdcdca150e1f1d6333b08c675e1c5af7967afcb28b7984bf4dce8d8add31356
 Description: Brick Breaker — Bimvok Games
  Orientez les rebonds de la balle, enchaînez les destructions et traversez 100 niveaux de casse-briques.
 
+Package: bimvok-games-chrono-race
+Architecture: amd64
+Version: 0.1.0
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1307
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
+Filename: pool/main/bimvok-games-chrono-race_0.1.0_amd64.deb
+Size: 691232
+MD5sum: 32db1edf7d870dbd3b79fef9487b791b
+SHA1: e3ba7893bcd51435928ba96181d9feb9aafc3452
+SHA256: 43200756805e98bca7e061ca3b70a8cdd5bcdf24d721222798587ae73a057f77
+SHA512: 18aab49efe17359a2749c145d20f72eec304976f75d582520e2e2b3c3ceda164d5e75e189edf89600fa834718c1eb48806960b3c50f457875da3129e6eaa4391
+Description: Chrono race — Bimvok Games
+ Pilotez à vue sur un circuit côtier. Enchaînez trois tours et améliorez votre record dans ce contre-la-montre hors ligne.
+
 Package: bimvok-games-dart-wheel
 Architecture: amd64
 Version: 0.1.4-1
