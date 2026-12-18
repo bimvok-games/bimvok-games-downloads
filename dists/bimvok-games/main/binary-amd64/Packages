@@ -247,6 +247,40 @@ SHA512: cfde6c568b85086b6449dc26dc5e8c1dc043a06b819f020a2ec57951317287f215759dc7
 Description: Solitaire Klondike — Bimvok Games
  Retrouvez le solitaire classique avec tirage à une ou trois cartes.
 
+Package: bimvok-games-space-arena-shooter
+Architecture: amd64
+Version: 0.1.0
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1706
+Depends: libc6 (>= 2.29), libgcc-s1 (>= 3.0), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.10), libsdl2-ttf-2.0-0 (>= 2.0.14), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
+Filename: pool/main/bimvok-games-space-arena-shooter_0.1.0_amd64.deb
+Size: 1022008
+MD5sum: ff545d197a216b7c03a89c3e2be57f04
+SHA1: d774363262d605e22ddc61e437cf4c87877ae41c
+SHA256: 19f98c2ebb417cb0f4039a14c31d4c862b89e06cd11b464e0228b8c09de15a65
+SHA512: 7ff09426c1e4b8a05557741e1f9dddd4397e9ec46131417efe25e14de164d4804f2f975cc65848ed6c0c2e70f8bf70162f7ca404cf566833ccc53f417a05d856
+Description: Space Arena Shooter — Bimvok Games
+ Survis aux vagues de vaisseaux venus des quatre côtés de l’arène.
+
+Package: bimvok-games-space-shoot-em-up
+Architecture: amd64
+Version: 0.1.0
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1700
+Depends: libc6 (>= 2.29), libgcc-s1 (>= 3.0), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.10), libsdl2-ttf-2.0-0 (>= 2.0.14), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
+Filename: pool/main/bimvok-games-space-shoot-em-up_0.1.0_amd64.deb
+Size: 1016812
+MD5sum: 673fe6f537dc10861af33070d85b0cff
+SHA1: 60a4c77829fe65651cf7a80c7e2315af05a3b39d
+SHA256: f0253f2d24f3d4d6a48cb94ad9f7bfaa448e5efca79a1810bf9372345958407f
+SHA512: b2446ecffb6b6ad91740aaf035b61f78763c30d0bc3040179bcbe6452b97e4a66354f234d2c0b8d9d96a3a187fb6608efb1344ef2aa31b6aec9f2c0d8bc7a85c
+Description: Space Shoot ’Em Up — Bimvok Games
+ Pilote un vaisseau dans un secteur spatial à défilement vertical.
+
 Package: bimvok-games-stack-tower
 Architecture: amd64
 Version: 0.1.4-1
