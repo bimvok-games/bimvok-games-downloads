@@ -48,6 +48,23 @@ SHA512: 64f9ae8e5f26e8f1fcc89b83c1aafb6afa92c195fe781a7bb7cdd9810dca60d06664806e
 Description: Bouncy Ball — Bimvok Games
  Visez les étoiles dorées et récupérez vos billes dans quatre constellations générées à chaque partie.
 
+Package: bimvok-games-brick-breaker
+Architecture: amd64
+Version: 0.1.0
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1027
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.10), libsdl2-ttf-2.0-0 (>= 2.0.14), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
+Filename: pool/main/bimvok-games-brick-breaker_0.1.0_amd64.deb
+Size: 403356
+MD5sum: 559329497b5bf4723b6befdc2a2a1874
+SHA1: caf80f0393cc9c63d6f5e1ff3fda63be5ca10c77
+SHA256: 3b831eb67ebe8f37a651be1fb5a640e2aad0386464a0f7a95272ef76f170dc50
+SHA512: 665cfe176fdcdca150e1f1d6333b08c675e1c5af7967afcb28b7984bf4dce8d8add313560727b7cf3694b54c78797cd426a25e4026a14b197f23b1863a8cb14b
+Description: Brick Breaker — Bimvok Games
+ Orientez les rebonds de la balle, enchaînez les destructions et traversez 100 niveaux de casse-briques.
+
 Package: bimvok-games-dart-wheel
 Architecture: amd64
 Version: 0.1.4-1
@@ -122,20 +139,37 @@ Description: Jump, jump, jump ! — Bimvok Games
 
 Package: bimvok-games-launcher
 Architecture: all
-Version: 0.1.10
+Version: 0.1.11
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 2693
+Installed-Size: 159
 Depends: python3 (>= 3.8), python3-gi, gir1.2-gtk-3.0, ca-certificates, apt, dpkg, sudo
-Filename: pool/main/bimvok-games-launcher_0.1.10_all.deb
-Size: 2630352
-MD5sum: e4dada99e6bf683c97e6eb4ebeed9b28
-SHA1: 2d7b96862403552dc8b605e68ac8183f2fead604
-SHA256: 78f5b911fe18e6d1c4ae07b6160d933b51d243225b33d4d782b8b4e63bd7a104
-SHA512: 9e77f77f9b413ecd5b548d09fb04374b1a95116764eab622f26d597616d4a7054ab2d8fe240c62b64553d44229ad48a2cb8a0af4a772a31cd765a9cafdee3e25
+Filename: pool/main/bimvok-games-launcher_0.1.11_all.deb
+Size: 36740
+MD5sum: e3068d341bc6243680c8ba7569fadcf9
+SHA1: 09e6aee85d50a2ff922c904b23f3b9848495be89
+SHA256: 4adff28207d07341785124efff5bd1d69d45ad4d3e6812933a1a6a185d24f7eb
+SHA512: 915cfd2c26e137bcffcf041a36c19c4c3fcde89479f27896295304c0eb8f5d2550bdbf3bc4f7bf5f188195db332a5af6eae7ffd5d486dd99d36bfaa6269a22d0
 Description: Bimvok Games Launcher
  Download and install games from the Bimvok Games catalogue.
+
+Package: bimvok-games-match-3-endless
+Architecture: amd64
+Version: 0.1.0
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1031
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.4), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.10), libsdl2-ttf-2.0-0 (>= 2.0.14), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
+Filename: pool/main/bimvok-games-match-3-endless_0.1.0_amd64.deb
+Size: 405324
+MD5sum: 10f703fd6a7a73e559338d9060194f2a
+SHA1: 6ef54f8968d2a3fbcc38d9862a764fdf580dee89
+SHA256: b70421df80d7b0823519669ddc8eb149a02e837f6be154a698f1717ce7a91773
+SHA512: baef83145dcfc4c59cd05d56fe7a3e1856008c75c11f57482474158b41c789f26d383ecae3ec75ece3295a18c1e6adcd0600ce7f4434d6c2f3d160e072777e9b
+Description: Match 3 Endless — Bimvok Games
+ Alignez des symboles, créez des bonus et enchaînez les cascades.
 
 Package: bimvok-games-memory
 Architecture: amd64
@@ -210,6 +244,23 @@ SHA256: ff215de1f6687ceeb84ab5ad4c0973a0fcd0356b5f6dece56c5860a3426233d2
 SHA512: a6454da32f7305b57ee72ce09ece90a2eeaed62ee04c228a297749a0af4a8c09e6657d7bd605f53c7ba184cdd635903de4d6956f5bb85093f1f6764f34bdb777
 Description: Pinball versus Lava — Bimvok Games
  Propulsez une perle d’ambre d’étage en étage et battez votre record avant que la lave vous rattrape.
+
+Package: bimvok-games-pipe-puzzle
+Architecture: amd64
+Version: 0.1.0
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1114
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.10), libsdl2-ttf-2.0-0 (>= 2.0.14), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
+Filename: pool/main/bimvok-games-pipe-puzzle_0.1.0_amd64.deb
+Size: 436128
+MD5sum: ad51124cbdb50dc49d95fe85a2385e1c
+SHA1: 7c1b917b7fd1a5797809705cc2ff5d7db0fdb9a8
+SHA256: 8202a90ab3853060558cb7e7f913375d8747cd7c0c0b29c1e5cefff99915e863
+SHA512: e55959859296611f24a5a5a43765567b56c3bdafac6f291487f59b0ed79f9a23cd20b02fc38b8e73a7c2a8b8ef51e5307c719c241cd63f2e30669cfa6d6fc27e
+Description: Pipe Puzzle — Bimvok Games
+ Orientez les tuyaux et faites circuler l’eau dans des réseaux sans fuite.
 
 Package: bimvok-games-pong-hockey
 Architecture: amd64
