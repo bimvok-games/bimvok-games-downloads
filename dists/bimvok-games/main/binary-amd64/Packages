@@ -190,18 +190,18 @@ Description: Match 3 Endless — Bimvok Games
 
 Package: bimvok-games-memory
 Architecture: amd64
-Version: 0.1.8
+Version: 0.1.9
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 2327
+Installed-Size: 2408
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
-Filename: pool/main/bimvok-games-memory_0.1.8_amd64.deb
-Size: 1276972
-MD5sum: b0f25d6e27bd3099d4e58d23877bc5f9
-SHA1: ac019552ce52373861c0c118921ef51fef63b37d
-SHA256: e15edd72791d6bdfe50fc1008b927766984069ffdf8131de2032f40e6f5c0057
-SHA512: ab0b0fd8bb76589c473b3f5c88c926f7acd550ed2a7ecc677a50822190183b0120873630b5ede4ce06ab6f9f4e20141ff2f9f5c2ff884b7abdf1b83b5139f229
+Filename: pool/main/bimvok-games-memory_0.1.9_amd64.deb
+Size: 1422876
+MD5sum: bc39d89fed9dbb89b3239bd965db7a8a
+SHA1: 53ec95063f70f3f8cc2bec75bc818f30a54830a4
+SHA256: fbd90cb417bd29cad74690d1533e37080398aaa79a61fa6bbfa49dc0193d9de4
+SHA512: a0920d9f0b83bca1d5121096c6853c13faa53e4e2a6f0946b1cb6ab7eef0f164238371eb49aa7be664c96535f23a986ba754881f6d93ccfa7f26b8643c802873
 Description: Memory — Bimvok Games
  Retrouvez les paires à votre rythme, seul ou à deux sur le même écran.
 
