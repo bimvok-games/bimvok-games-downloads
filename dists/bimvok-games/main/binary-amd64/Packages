@@ -576,18 +576,18 @@ Description: Tower Defense: Tank Assault — Bimvok Games
 
 Package: bimvok-games-wizard-survivor
 Architecture: amd64
-Version: 0.1.11
+Version: 0.1.12
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 1624
+Installed-Size: 2699
 Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.10), libsdl2-ttf-2.0-0 (>= 2.0.14), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
-Filename: pool/main/bimvok-games-wizard-survivor_0.1.11_amd64.deb
-Size: 957124
-MD5sum: b6ddbf16e8b670913b1a03ae1d6ced58
-SHA1: 3e240ca88d3454da9f1619d1a7206da77df4ba39
-SHA256: 60eb89f1e5a9baf36a33c445652c7a6fc8cdd8082c4092ba42f3339ca3463763
-SHA512: c7a66768a9c532aaf8c41fb2de9785ba31e9782a619cc7da48fcce2548e95c42a917f005e0c70ea44b27b89224320746cb9e9cadc1f89723f9aa1b0591231217
+Filename: pool/main/bimvok-games-wizard-survivor_0.1.12_amd64.deb
+Size: 1981588
+MD5sum: 1ba223c3424438a4bc2f4ba627eb25c9
+SHA1: 54b0694849ed872ecd8c58a13843b296998aeb9b
+SHA256: a376844d832bfa7fe6d2220723837520c9b86fe7545d560c7afb4ebf6297c017
+SHA512: 6cd98da1df6f45b215d677c0ed24b1aa20be33f205b02afa299122415eaea1bd7fa21d516bbdad5b71e7fd8e2aef0f0410355631574e18ac6d1fc755440bb5ae
 Description: Wizard Survivor — Bimvok Games
  Explore un royaume magique au clavier ou à la manette et trouve des trésors.
 
