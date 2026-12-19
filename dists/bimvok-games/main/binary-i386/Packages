@@ -156,18 +156,18 @@ Description: Jump, jump, jump ! — Bimvok Games
 
 Package: bimvok-games-launcher
 Architecture: all
-Version: 0.1.12
+Version: 0.1.13
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 2982
+Installed-Size: 3307
 Depends: python3 (>= 3.8), python3-gi, gir1.2-gtk-3.0, ca-certificates, apt, dpkg, sudo
-Filename: pool/main/bimvok-games-launcher_0.1.12_all.deb
-Size: 2902968
-MD5sum: 7d04ad1c56a7d50a33ee2def4d5cb3db
-SHA1: a94c3102ffd9142230ce59c67b9e172f7b9785ee
-SHA256: 28c228499a7f85a11ca68738346721770142761511018187fded12bd29468e13
-SHA512: f85c758173f0c8f67277384694badccc39ab8f72f6b2520218ef7aa6522408b85666dfd8b01536fe714ad308220966ba49e0ddf6279695c3d40181809f717cb1
+Filename: pool/main/bimvok-games-launcher_0.1.13_all.deb
+Size: 3222980
+MD5sum: 8d0b0206ad3320a51b40a024972c9d41
+SHA1: 43ffb0cf47e24120ccb0ac3b58e7576cf9b74c92
+SHA256: 673280eb511111ee91f5183cd35e68ce99f48cc0f1949f1afed68c1a7f791012
+SHA512: 13e29a15cf086132aea92939c6d726f910262c9a4634bbe74d32f308bda7eaf85ee68dbfd8cde072490e81cbbf5e70eb7ec55629e008c1ae21d984289c901e5e
 Description: Bimvok Games Launcher
  Download and install games from the Bimvok Games catalogue.
 
