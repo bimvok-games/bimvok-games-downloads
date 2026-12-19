@@ -277,20 +277,20 @@ Description: Pinball classic — Bimvok Games
 
 Package: bimvok-games-pinball-duel
 Architecture: i386
-Version: 0.1.8
+Version: 0.1.9
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 985
+Installed-Size: 1014
 Depends: libbox2d2 (>= 2.4.1), libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
 Conflicts: bimvok-games-duel-de-batteurs
 Replaces: bimvok-games-duel-de-batteurs
-Filename: pool/main/bimvok-games-pinball-duel_0.1.8_i386.deb
-Size: 395196
-MD5sum: 72d2698a0806cdc76b6d55f552fade1b
-SHA1: dada94db8cd511530c065d08309f0ff4f8f3e5d8
-SHA256: cb6fc3f418dc34a58f87503d3845166b8b736d8992eab931a91635fdd70d5720
-SHA512: 3cfaab2f3af817301f4ad0b80dc42503eeb9e97124c59eaa57377c6ce9eaba33a290bc5f4237ac76918a340a6d485e9ab07e8c84a9a6caab7fc41cad77158694
+Filename: pool/main/bimvok-games-pinball-duel_0.1.9_i386.deb
+Size: 403988
+MD5sum: 8218d9fd62b776a48a6e80872631b4a1
+SHA1: 596d3aa43593d87c376faf4c33b783ca821aa530
+SHA256: 963e376ba026c5e83f1e72d2e1de3ddd1e8db41b81649b995c26874f6523d265
+SHA512: 9e04c2b3f3767165e8f615ccd6ac9d2310dcf8146a14a42ea41dbc79a28c6b889fbd878ae8426d34a4a1b9c596d7a8eae822dda8e78c20f7a6e5c1f46b045161
 Description: Pinball duel — Bimvok Games
  Défendez votre ligne de but avec deux batteurs dans une arène à deux joueurs sur le même clavier.
 
@@ -332,20 +332,20 @@ Description: Pipe Puzzle — Bimvok Games
 
 Package: bimvok-games-pong-hockey
 Architecture: i386
-Version: 0.1.8
+Version: 0.1.9
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 975
+Installed-Size: 992
 Depends: libbox2d2 (>= 2.4.1), libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
 Conflicts: bimvok-games-duel-de-glace
 Replaces: bimvok-games-duel-de-glace
-Filename: pool/main/bimvok-games-pong-hockey_0.1.8_i386.deb
-Size: 391460
-MD5sum: b4b2cca718b533ac2a3e6bed460aab5c
-SHA1: 70f10aca98b61cb3e8b9bcc9fef148ab0ffafa41
-SHA256: 649e8ad8ad69ffe630c7e5c07400f86cdeb6d977ee151f3b78fe5f958826114d
-SHA512: e6aa633a08208b67608433a0e04c9ea1e4848254d4fb2987a7ef3cbdf857a73b206bb81eb6bf9aa8a48de882251a90e42510264edf5ab6459e886d2214a367b7
+Filename: pool/main/bimvok-games-pong-hockey_0.1.9_i386.deb
+Size: 398088
+MD5sum: 07216631bef83a54c3c754f0c0c2f634
+SHA1: 7bee97b108dbdeb6c198c409e6f7a6d0fbb622f5
+SHA256: ccefc731755a1f4f75fab9272570b0a067abf97df37398ef24a28ec5e3a71b31
+SHA512: bfd7f897d9e22b64f769378956e16f94721f8538de67c83e3a22a54c188292258c882e40aa4186461993826b5ebbf768eb8f39ac0d70253b2a17b95095042326
 Description: Pong Hockey — Bimvok Games
  Défendez votre cage et jouez les bandes dans un duel de hockey sur le même clavier.
 

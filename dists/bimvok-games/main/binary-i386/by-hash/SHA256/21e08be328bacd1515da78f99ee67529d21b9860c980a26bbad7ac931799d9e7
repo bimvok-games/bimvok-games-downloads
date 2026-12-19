@@ -1,0 +1,609 @@
+Package: bimvok-games-archive-keyring
+Architecture: all
+Version: 1.0
+Priority: optional
+Section: misc
+Maintainer: Bimvok Games
+Filename: pool/main/bimvok-games-archive-keyring_1.0_all.deb
+Size: 1908
+MD5sum: 11198c7d357227812dcba7d46297742d
+SHA1: f792feb5f4b83054ce18323cec384b5d14f61d02
+SHA256: ba9ffb228b40bd900e380133ce406cd0f6d5b0da611922509b64da1996c6fc45
+SHA512: b71174831ac8d338786234abcbc656b72db5fbed376b7eb1fd1087737eb5f544725dda822252fa17e1486e09b84ca5a0a6d7266a1b18a2e4d85eef503dbbb670
+Description: Signing key and APT source for Bimvok Games
+
+Package: bimvok-games-belote
+Architecture: i386
+Version: 0.1.9
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 8470
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
+Filename: pool/main/bimvok-games-belote_0.1.9_i386.deb
+Size: 3845024
+MD5sum: 2333fabb3cb7925293b7e486cb4fd476
+SHA1: 9458891426e37df13e068ca398fba91b1d50e569
+SHA256: 89499c8df67f6bee931a7485523a755a0aae24ec08394354b8800f12e043b2b5
+SHA512: 31317fd62c800a2b02469e636846c561e609c9f14a27cc1ebd010a7ea36f5a1f13e3b0b442e5cf7f781992f0a23dc8fa3c9d737ac5e9d8f3dc5d27c5756fc309
+Description: Belote — Bimvok Games
+ Jouez à la belote classique avec un partenaire et deux adversaires virtuels.
+
+Package: bimvok-games-bouncy-ball
+Architecture: i386
+Version: 0.1.8
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 982
+Depends: libbox2d2 (>= 2.4.1), libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
+Conflicts: bimvok-games-constellations
+Replaces: bimvok-games-constellations
+Filename: pool/main/bimvok-games-bouncy-ball_0.1.8_i386.deb
+Size: 396732
+MD5sum: da47d800a9c9a0474785cd716be13e6e
+SHA1: efdc32b04a0a1e3df17df0dfe436696b21803bea
+SHA256: db84627b79568f07e8a1312774d87732455dd11245899237dd0054c83c19fe84
+SHA512: 71aa681ae95e571853886184471328b6d696043a839e6bb42a458767ab66c3cae21be85d90a3bc228cc330508117232d6580d2628ff692a78d1285a1fec91a20
+Description: Bouncy Ball — Bimvok Games
+ Visez les étoiles dorées et récupérez vos billes dans quatre constellations générées à chaque partie.
+
+Package: bimvok-games-brick-breaker
+Architecture: i386
+Version: 0.1.8
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1050
+Depends: libc6 (>= 2.35), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
+Filename: pool/main/bimvok-games-brick-breaker_0.1.8_i386.deb
+Size: 417324
+MD5sum: 21bc61459be07933365361cd6c2ae3a4
+SHA1: c74f0253220540e4ff3883f7953955dcb3909ab5
+SHA256: 5ea5e4e0943805a3cf43a1268ef469314f56a023cf54fb9a426a51a04bd683c0
+SHA512: ade466d206104df60a1e9a9449cab2185a3e6b5a80191bbcad1f097211be29b54396db866210fe83263b0a5ca87dbfe542837dab0b0eb10569dc64bc04209e19
+Description: Brick Breaker — Bimvok Games
+ Orientez les rebonds de la balle, enchaînez les destructions et traversez 100 niveaux de casse-briques.
+
+Package: bimvok-games-chrono-race
+Architecture: i386
+Version: 0.1.8
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1314
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
+Filename: pool/main/bimvok-games-chrono-race_0.1.8_i386.deb
+Size: 702472
+MD5sum: 9e911214a8a8933826332c9164112eba
+SHA1: 8619cbcb037d562e946dc26ffec342959025558d
+SHA256: 75eef37a60b35b133ea1fcee53da3a3daa129cc0a4d0143aec5f78d482f959dd
+SHA512: f92379fe73ba4f82f54f44ed3ebee3235230bf51817eb707b71cedad8b0e1041507ebed82a423ea9597daee7dfee10640e71570821a7c752c71fb2f6cb7105a9
+Description: Chrono race — Bimvok Games
+ Pilotez à vue sur un circuit côtier. Enchaînez trois tours et améliorez votre record dans ce contre-la-montre hors ligne.
+
+Package: bimvok-games-dames
+Architecture: i386
+Version: 0.1.0
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1072
+Depends: libc6 (>= 2.4), libgcc-s1, libstdc++6 (>= 9), libpng16-16 (>= 1.6.2), libsdl2-2.0-0 (>= 2.0.10), libsdl2-ttf-2.0-0 (>= 2.0.15)
+Filename: pool/main/bimvok-games-dames_0.1.0_i386.deb
+Size: 459028
+MD5sum: 3b44b889cd3efe09f6802f3896d96535
+SHA1: 6371d98f3cd4c289eb53647594b95077a6f0f479
+SHA256: 24178124f5d74b29407b3583f128f658dd03b8a0bcaa7f5923b8f3e23701f6be
+SHA512: 665a12e6c6f6789de52fb637b65a05c81fcc668f82414a20582a1390e162a1e891f5f110254b08ae47ba81627cac778e628732213932ded52fb694988ddfcca3
+Description: Jeu de dames — Bimvok Games
+ Jouez aux dames internationales sur le plateau à 100 cases.
+
+Package: bimvok-games-dart-wheel
+Architecture: i386
+Version: 0.1.8
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1046
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
+Conflicts: bimvok-games-crayons-en-orbite
+Replaces: bimvok-games-crayons-en-orbite
+Filename: pool/main/bimvok-games-dart-wheel_0.1.8_i386.deb
+Size: 419532
+MD5sum: d53c209ce5f6121133a87c5478e89423
+SHA1: 660739c0693c34ad9613a51e220b1739154bc9d5
+SHA256: fea6b5bb8f3bc430ab182b15a4a60adc5516e4519ca3607c2b68438ddb72788c
+SHA512: 7acc2a904b257917fb3b02cdbf671f26a8bd81fd156c7237b9c8b3a1118ac28c4cc4de566029deed9c6d6ab3ae5dcb0a2e75278c84666794de42c022c5b337f2
+Description: Dart wheel — Bimvok Games
+ Lancez vos fléchettes sur une cible en rotation. Visez les espaces libres et enchaînez les cibles.
+
+Package: bimvok-games-dominos
+Architecture: i386
+Version: 0.1.9
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 2406
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
+Filename: pool/main/bimvok-games-dominos_0.1.9_i386.deb
+Size: 1206104
+MD5sum: 7d4969b0651f866c948fa646fdc6170a
+SHA1: aa69d7889b66d658f9ac081f2f72e2e808e3545f
+SHA256: 17859a10c06d5380941097dbe036f66552fcb8f980fa1fbad8b6eb3e0a07fd33
+SHA512: 0ae8adda01b9484c7ce325a2e982d43b7915a8698a7b76d73a42e02e84f00cd01bcd5b0448b147224fbdeb3ef08b5c62775adfa5b7951a4cb677ab7d6baf9cb9
+Description: Dominos — Bimvok Games
+ Dominos double-six avec pioche, manches et trois niveaux d’adversaire.
+
+Package: bimvok-games-duo-de-route
+Architecture: i386
+Version: 0.1.9
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1056
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
+Filename: pool/main/bimvok-games-duo-de-route_0.1.9_i386.deb
+Size: 422472
+MD5sum: 42d0841dfc3b2cde525be083fc8fd461
+SHA1: 2b36dce39d857395e954c9d271f00d572d74d782
+SHA256: 0ba04a1a8ee1c14524dde14911130bc3b98d77e397a2a4fb710009b9c89e4894
+SHA512: 8885fe4da20ec7fb76ceaaa8e65426b6137f4081414de4c2430f72c29d3b9f6eb827fc3d22aace848654c4143d766dcc5c8df552dbb0d393082e22cf6c35b0ae
+Description: Duo de route — Bimvok Games
+ Pilotez deux voitures, prenez chaque anneau et évitez les carrés. Jouez seul ou à deux sur un clavier.
+
+Package: bimvok-games-echecs
+Architecture: i386
+Version: 0.1.0
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1684
+Depends: libc6 (>= 2.29), libgcc-s1, libstdc++6 (>= 9), libpng16-16 (>= 1.6.2), libsdl2-2.0-0 (>= 2.0.10), libsdl2-ttf-2.0-0 (>= 2.0.15)
+Filename: pool/main/bimvok-games-echecs_0.1.0_i386.deb
+Size: 766868
+MD5sum: 43c8f8d341eeb9927937488e9054d546
+SHA1: 0d84d660d77860ea41e566c8bff7910f99d43e5c
+SHA256: dc63594ade0cb1c22684f0110119e5d19deb26badd44c666c3d916f36aec19c1
+SHA512: 4f32bb2e5d34b21431b25991292215773881232415cf994a42f647ff1b0d8c17b725d43805871babe57e95188e8eda8c20e8220069d439371ab3cd5e2d156620
+Description: Échecs — Bimvok Games
+ Affrontez quatre personnalités de Rodent IV ou jouez à deux sur le même PC.
+
+Package: bimvok-games-hungry-fish
+Architecture: i386
+Version: 0.1.0
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1103
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
+Filename: pool/main/bimvok-games-hungry-fish_0.1.0_i386.deb
+Size: 471128
+MD5sum: cc3d536c1e1dbad8c7ffda219c319bc7
+SHA1: 8a6f426ec6896767c47eb7eb965821db7a44e98c
+SHA256: fb3615c772a54bb68f0b38c2ca80cd8dc42d29fd564cc035e51b653f122f741b
+SHA512: f85abf59f1dbf996c6c637a5a3dbeead5e3813c20411561e38fe096ad77b8ba3074936a43178fc162e38b91fe390d9f5fb51bd766d17f4113b9b254f170b060f
+Description: Hungry Fish — Bimvok Games
+ Explorez un littoral généré à chaque plongée. Devenez le plus gros poisson en cinq minutes. Les grottes étroites abritent les petits poissons.
+
+Package: bimvok-games-jump-jump-jump
+Architecture: i386
+Version: 0.1.10
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1932
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
+Conflicts: bimvok-games-phare-des-nuages
+Replaces: bimvok-games-phare-des-nuages
+Filename: pool/main/bimvok-games-jump-jump-jump_0.1.10_i386.deb
+Size: 745608
+MD5sum: f367748f91975053b38515001a762e1e
+SHA1: e2d83d7470d473312b301b084760bfb72aa96615
+SHA256: 81d78848b0835271c62f45609459f2bc8513fbdffcd26f79e714b750c352b03d
+SHA512: 601fc1f75ae4897f696ef30d02c2507a3c8e4541196c9d504a1450ed7195e670d30a43a87dc9fde8054611cb96e039341ad98ab782c1578915c4abff6f35951a
+Description: Jump, jump, jump ! — Bimvok Games
+ Grimpe de nuage en nuage avec des sauts automatiques, des trampolines et des jetpacks.
+
+Package: bimvok-games-launcher
+Architecture: all
+Version: 0.1.14
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 3637
+Depends: python3 (>= 3.8), python3-gi, gir1.2-gtk-3.0, ca-certificates, apt, dpkg, sudo
+Filename: pool/main/bimvok-games-launcher_0.1.14_all.deb
+Size: 3533364
+MD5sum: 665862983dd61379fc04bb70dd461542
+SHA1: bf76788f54987858097a384efa749ff227036710
+SHA256: dd7f45bc7dfb0b53000b0f3ba71854f342a65e6f1b40713de41e7207aac3a445
+SHA512: 73dfd6e25986125dfde53ad6e066917260433361685510a1ef089d173cad05d40c1b254b21f1f8b9566a18c03a6199b9362452ba14813d92f374dafe8f4988fa
+Description: Bimvok Games Launcher
+ Installer et lancer des jeux Bimvok Games.
+
+Package: bimvok-games-match-3-endless
+Architecture: i386
+Version: 0.1.8
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1042
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
+Filename: pool/main/bimvok-games-match-3-endless_0.1.8_i386.deb
+Size: 415944
+MD5sum: e411964fddcbc30fe50ac36579d0f6da
+SHA1: dc7acc43fb8adb39c7fc016be9037a8aca1fcb1b
+SHA256: 7ac48bbede63223bee0c03d0ff670e1d15d14e594c1edc5007c79393559a9b01
+SHA512: eeed8479204de24cdd70ab24c6ebc2a325e4f4cb600b200f55198ed06608ca0f24cee104e6be5f79f9e0944ca2840fdd291e202fa5a22cfe312d9db4e6fb13eb
+Description: Match 3 Endless — Bimvok Games
+ Alignez des symboles, créez des bonus et enchaînez les cascades.
+
+Package: bimvok-games-memory
+Architecture: i386
+Version: 0.1.9
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 2419
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
+Filename: pool/main/bimvok-games-memory_0.1.9_i386.deb
+Size: 1431116
+MD5sum: e4a773936e47b764e4859e276de712ab
+SHA1: a0763d6ab64d45edfd8dd438c6c91615b50cf871
+SHA256: 43c72dc5bb627ef5c70d0ed8ee750cd6ae343b3bffe4c8612197ab607d3a8011
+SHA512: 75be42742a62d713b3dc09fbf603e4b0463d71de1ca4b76ff354893891e41288ab3cb61fab266da9a47da26e3b64f0c17b841ecb4f4347cfc5364f4e1eb86154
+Description: Memory — Bimvok Games
+ Retrouvez les paires à votre rythme, seul ou à deux sur le même écran.
+
+Package: bimvok-games-pinball-classic
+Architecture: i386
+Version: 0.1.8
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 982
+Depends: libbox2d2 (>= 2.4.1), libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
+Conflicts: bimvok-games-horlogerie
+Replaces: bimvok-games-horlogerie
+Filename: pool/main/bimvok-games-pinball-classic_0.1.8_i386.deb
+Size: 394900
+MD5sum: f0020bc23a693a2d54e9542f81d3529b
+SHA1: fc579abaf0ac5eb3026d72c5354ec8c80892dbbb
+SHA256: c925eadd0da655681189ba3fe9fde85cdd541c08b751b747bf8d651cf0acf9e4
+SHA512: 152699febaf94ba530c1b18107ea42106c8898e22349cd504b9341fe04fc0ef6b36e58ec91078ed616402014644ad4da61edd08551be1b880713de9bdd9d5891
+Description: Pinball classic — Bimvok Games
+ Lancez trois billes sur une table de flipper mécanique, allumez les quatre cibles et battez votre record.
+
+Package: bimvok-games-pinball-duel
+Architecture: i386
+Version: 0.1.9
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1014
+Depends: libbox2d2 (>= 2.4.1), libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
+Conflicts: bimvok-games-duel-de-batteurs
+Replaces: bimvok-games-duel-de-batteurs
+Filename: pool/main/bimvok-games-pinball-duel_0.1.9_i386.deb
+Size: 403988
+MD5sum: 8218d9fd62b776a48a6e80872631b4a1
+SHA1: 596d3aa43593d87c376faf4c33b783ca821aa530
+SHA256: 963e376ba026c5e83f1e72d2e1de3ddd1e8db41b81649b995c26874f6523d265
+SHA512: 9e04c2b3f3767165e8f615ccd6ac9d2310dcf8146a14a42ea41dbc79a28c6b889fbd878ae8426d34a4a1b9c596d7a8eae822dda8e78c20f7a6e5c1f46b045161
+Description: Pinball duel — Bimvok Games
+ Défendez votre ligne de but avec deux batteurs dans une arène à deux joueurs sur le même clavier.
+
+Package: bimvok-games-pinball-versus-lava
+Architecture: i386
+Version: 0.1.9
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1006
+Depends: libbox2d2 (>= 2.4.1), libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
+Conflicts: bimvok-games-faille-ambre
+Replaces: bimvok-games-faille-ambre
+Filename: pool/main/bimvok-games-pinball-versus-lava_0.1.9_i386.deb
+Size: 405824
+MD5sum: 9c7bfd48016a75c7987b6e8e916f7907
+SHA1: 51309e6223dd9210fa5a5f18e9149a63e58d1a44
+SHA256: 53bd17d90dd1d7922126947c207db2839b5ae5c402da76809a2845f375c881f1
+SHA512: a352b6e924b3bd185b215662bb7d61dc2e95ca4670f9dc51d147ed93c3fe017ef3e55a52cfe7176873e4a588ba5d7b90efbc02fea5935ce073b1b0ad1d4ade56
+Description: Pinball versus Lava — Bimvok Games
+ Propulsez une perle d’ambre d’étage en étage et battez votre record avant que la lave vous rattrape.
+
+Package: bimvok-games-pipe-puzzle
+Architecture: i386
+Version: 0.1.8
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1125
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
+Filename: pool/main/bimvok-games-pipe-puzzle_0.1.8_i386.deb
+Size: 446752
+MD5sum: 37114da23c092d8a6557024bdbc2c6b6
+SHA1: d54f60de3629eed5cbc5a6d7f485d863d73908b9
+SHA256: a083b370a3449bdf55f588498b4e8a58a462962cbcbc8941534833d85c9d3410
+SHA512: 704d2f33b3fecc457773892f592bbbb163d7fd0f7f1de0fa97668bcc4f640d3aa7f9d29f292770b1172ef50497baa33beb36d0fe1b12ce54df29ecdd67ff2c8a
+Description: Pipe Puzzle — Bimvok Games
+ Orientez les tuyaux et faites circuler l’eau dans des réseaux sans fuite.
+
+Package: bimvok-games-pong-hockey
+Architecture: i386
+Version: 0.1.9
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 992
+Depends: libbox2d2 (>= 2.4.1), libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
+Conflicts: bimvok-games-duel-de-glace
+Replaces: bimvok-games-duel-de-glace
+Filename: pool/main/bimvok-games-pong-hockey_0.1.9_i386.deb
+Size: 398088
+MD5sum: 07216631bef83a54c3c754f0c0c2f634
+SHA1: 7bee97b108dbdeb6c198c409e6f7a6d0fbb622f5
+SHA256: ccefc731755a1f4f75fab9272570b0a067abf97df37398ef24a28ec5e3a71b31
+SHA512: bfd7f897d9e22b64f769378956e16f94721f8538de67c83e3a22a54c188292258c882e40aa4186461993826b5ebbf768eb8f39ac0d70253b2a17b95095042326
+Description: Pong Hockey — Bimvok Games
+ Défendez votre cage et jouez les bandes dans un duel de hockey sur le même clavier.
+
+Package: bimvok-games-puissance-4
+Architecture: i386
+Version: 0.1.0
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1067
+Depends: libc6 (>= 2.4), libgcc-s1, libstdc++6 (>= 9), libpng16-16 (>= 1.6.2), libsdl2-2.0-0 (>= 2.0.10), libsdl2-ttf-2.0-0 (>= 2.0.15)
+Filename: pool/main/bimvok-games-puissance-4_0.1.0_i386.deb
+Size: 455004
+MD5sum: 9a6209121e886a570a8ee476b40e9428
+SHA1: ff5dbcdafea1fb0b96a3cfd2d2ec68acd898dbcd
+SHA256: f663b5ca66ee05c7e64ea4a327c00d0b6ff2853864a5a228af0b062ee3104b6b
+SHA512: 5ce3da315f742f1661ecb39aee62a50ee7b6f64091e33b929651da846e3e85ef4afc902a5a23b482887f2f509c4bb0b010fe76b55c568defa3d4014c5993c1fe
+Description: Puissance 4 — Bimvok Games
+ Alignez quatre jetons avec la gravité, seul ou à deux sur le même PC.
+
+Package: bimvok-games-raycaster-wave-survivor
+Architecture: i386
+Version: 0.1.0
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1071
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
+Filename: pool/main/bimvok-games-raycaster-wave-survivor_0.1.0_i386.deb
+Size: 456220
+MD5sum: 6d81cea0593cbfec106206404f3b007b
+SHA1: 6f5790580afb61f6771cd1b9a478486e1ec1c18c
+SHA256: 0f57d2caaaaacacc18cc1eeb0e5c2da677f10ff71b08930c4a7cb9fa571f61d0
+SHA512: 3a64c154394c10ac3c0544dd5b05791752cc7a3955eeb819ab7471dd7673e89d37576fbe2de1faf7dc23b78193aee1f6307a6cd56d91b8e65a90bf8d0f0b19ca
+Description: Raycaster: Wave Survivor — Bimvok Games
+ Survivez aux vagues de sécurité dans un laboratoire scientifique.
+
+Package: bimvok-games-reversi
+Architecture: i386
+Version: 0.1.0
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1074
+Depends: libc6 (>= 2.4), libgcc-s1, libstdc++6 (>= 9), libpng16-16 (>= 1.6.2), libsdl2-2.0-0 (>= 2.0.10), libsdl2-ttf-2.0-0 (>= 2.0.15)
+Filename: pool/main/bimvok-games-reversi_0.1.0_i386.deb
+Size: 457308
+MD5sum: bb9edba8c0afbab69b2d47eafad8c7ce
+SHA1: 5d66ccb6b640bfe8c9c87aceec089bd44ec3b9ec
+SHA256: eb96e38b2243361e380b01f2d35c6bfc66c62ed4a757c56b07b97389a95d1317
+SHA512: a07e4fc21edd8ce3a75efdeaa70278d4e601cddc8a46ebcf386c8762190ad78e4e8f17516574d8fa9606734cb62d2e90703cddace10e616b7bbf10516e168018
+Description: Reversi — Bimvok Games
+ Encadrez les pions adverses pour les retourner et prendre la majorité.
+
+Package: bimvok-games-sokoban
+Architecture: i386
+Version: 0.1.8
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1334
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
+Filename: pool/main/bimvok-games-sokoban_0.1.8_i386.deb
+Size: 535780
+MD5sum: 919c470a97206a29732a81f38c8b7bd4
+SHA1: ddedcb02f32ed7aeeefb828d20b658c9695cf76d
+SHA256: 8cb3c4d3cfccafed70c690ee96c37799913b99ff550ddbad6e3d57b3d5db6e51
+SHA512: 088d3484b7d2608ea5c5d3b8f78025babf3306682a04d83ba4ce9ca587c279ac6ee6c5a5d52f7dafbf8298daca9d64e393a1fa2ac4f005ae79512bd63fc5f2bd
+Description: Sokoban — Bimvok Games
+ Poussez les caisses à leur place dans des entrepôts de plus en plus difficiles.
+
+Package: bimvok-games-solitaire
+Architecture: i386
+Version: 0.1.9
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 8417
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
+Filename: pool/main/bimvok-games-solitaire_0.1.9_i386.deb
+Size: 3764808
+MD5sum: 119d6172dc77946cfe6bba40ec3a5ebb
+SHA1: 6dbe2091f3b17f209c1a6b8628db7648978c0a06
+SHA256: 6b57346f686f4d88d2a4bfa97d8a8837508220b36906dfdea6a0c049d570cd36
+SHA512: e6fb7998feaabac618b5f8a0dd2963cf690c8e04a3faac42fc711cb4c3fe53ba9624f271fc8671449781131cb4350540773fed93b29c22d55045ea51586c4acb
+Description: Solitaire Klondike — Bimvok Games
+ Retrouvez le solitaire classique avec tirage à une ou trois cartes.
+
+Package: bimvok-games-space-arena-shooter
+Architecture: i386
+Version: 0.1.8
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1752
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
+Filename: pool/main/bimvok-games-space-arena-shooter_0.1.8_i386.deb
+Size: 1039080
+MD5sum: 1780ce3814daa627db3a2bc01d8b4c70
+SHA1: 50bab741708f5bc3f5420a990d4f1f847c891aee
+SHA256: b210f668de7803824b82a89b443c4c6344f936b8bab219c391e9e9e556d784ee
+SHA512: 3acd4d1fee99648a0b3aeeb8df141fa1e23e18805178c99513160c9020a03facba5c44d6c874dd3e9caeb457e0039d8c50fef3301d56771ad92f6919dc61212d
+Description: Space Arena Shooter — Bimvok Games
+ Survis aux vagues de vaisseaux venus des quatre côtés de l’arène.
+
+Package: bimvok-games-space-shoot-em-up
+Architecture: i386
+Version: 0.1.8
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1746
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
+Filename: pool/main/bimvok-games-space-shoot-em-up_0.1.8_i386.deb
+Size: 1033324
+MD5sum: 8f824d1ca02280b09dc2664e949703f8
+SHA1: f2e1d7316d8326634a4e9c46cecc0a4c2d79111f
+SHA256: 6eed9042b081a2dbc97ef92328f3557eacf6737b7341c0e16ff5f7b6432c89bc
+SHA512: a5af027b17abb870c0640af353f13605e5f78e03cc91b9a3b934b3fefe204092d22e3a015ff4981d9bc50996816fcde970a825946f20584101ff2fb2bb351595
+Description: Space Shoot ’Em Up — Bimvok Games
+ Pilote un vaisseau dans un secteur spatial à défilement vertical.
+
+Package: bimvok-games-stack-tower
+Architecture: i386
+Version: 0.1.8
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1075
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
+Conflicts: bimvok-games-tour-des-brises
+Replaces: bimvok-games-tour-des-brises
+Filename: pool/main/bimvok-games-stack-tower_0.1.8_i386.deb
+Size: 375072
+MD5sum: e6b5fd18bf74f3005f7781337c57d1e3
+SHA1: 0f74641423eda567a3f53e019292272f9f6b51d2
+SHA256: 5d575b236e9b409559aee238ca2e1a32c6d15dda759f1abd6446a98b3e1e95c7
+SHA512: 7ce73376c437de4c3ca3deef880cf6e7ccf9001ee49b23499768a52e7bec57206a2163cc3ec749ee1562400fe2a601029c8363ddab5e45b86a1d6629924455f5
+Description: Stack tower
+ Offline desktop game by Bimvok Games.
+
+Package: bimvok-games-stick-bridge
+Architecture: i386
+Version: 0.1.8
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1061
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
+Conflicts: bimvok-games-pont-de-poche
+Replaces: bimvok-games-pont-de-poche
+Filename: pool/main/bimvok-games-stick-bridge_0.1.8_i386.deb
+Size: 436772
+MD5sum: 9d3d63b8740172b85f035d77cd0c4bcd
+SHA1: 23d61219f74b30e048af6793c0e1e9a1afcb6d18
+SHA256: 6099b8e43cf3e489dc258518ce51590edbefa561ca344b388d0cccca1fe5218f
+SHA512: 1d6c490c49ef9ed45b8b0b9f6a184df53102fa07abf09f30186a67f3f8d02ada133631138f472fc7fc5a39d5e85567ca00a0234781a27aaf9dc27860f63d2ed1
+Description: Stick bridge — Bimvok Games
+ Mesurez votre pont, franchissez des ravins aux écarts variés et visez le centre pour battre votre record.
+
+Package: bimvok-games-store
+Architecture: all
+Version: 0.2.7
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 3803
+Depends: python3 (>= 3.8), python3-gi, gir1.2-gtk-3.0, ca-certificates, apt, dpkg, sudo
+Filename: pool/main/bimvok-games-store_0.2.7_all.deb
+Size: 3775024
+MD5sum: 5adabb5b4903afa85e4b114f2eb5d7f5
+SHA1: 3ab437eb72d1999e006c9a54a04deefe0e4ea743
+SHA256: 8a7d98e9f52722e5be783ac5a4a174ee069b20e100ee1cf3167009bcb0e4daee
+SHA512: ff82fcc391dbb9e2fba9a425910f2576d333c8ee1133631463dec2106b84ee081205d807dfa2439804f2a239192b0e28952d01c5679049004838284322999a5f
+Description: Bimvok Games Store
+ Installer et lancer des jeux Bimvok Games.
+
+Package: bimvok-games-tappy-plane
+Architecture: i386
+Version: 0.1.8
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1300
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
+Filename: pool/main/bimvok-games-tappy-plane_0.1.8_i386.deb
+Size: 668108
+MD5sum: daec0678651e6302662b26e361674ff9
+SHA1: be1e6ae963b2a342b75844cc6764b22b3e8c0b40
+SHA256: 06bef775c8b3b7620abfd031055bda4d805c2af2340390b847fd3962a5697b76
+SHA512: b6d7d490a74407df3c2df5df41ce6165d5715bdcb0a285ea899a1a448c19aea7f4e3db87187df3639684d37a7baff840b67e23726a79d3e561a57c2202c6f605
+Description: Tappy Plane — Bimvok Games
+ Pilotez un petit avion au-dessus d’une vallée. Un clic ou la barre d’espace donne une impulsion, et chaque passage franchi rapporte un point.
+
+Package: bimvok-games-tennis-highscore
+Architecture: i386
+Version: 0.1.8
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1042
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
+Filename: pool/main/bimvok-games-tennis-highscore_0.1.8_i386.deb
+Size: 415080
+MD5sum: ec0885131f736435e1a60265f067d86f
+SHA1: 9cfc6f2e72db44db6ec7ab699209974ded5bd3e4
+SHA256: 5536cead0c61ccab79ee977a1a2a4b339b525abe8f187215ce40efd4cf810c71
+SHA512: 4078ba114d740b5b783e7508b327c2a65e1e42c855dc8539001f650a9ba9ec95b39fe35f2a6ef1eb76ab3eb27ca8dd5fbd0cf4b028a5e8ec5747c06f74b6a6be
+Description: Tennis Highscore — Bimvok Games
+ Placez-vous sur le point de chute et enchaînez les renvois sur terre battue.
+
+Package: bimvok-games-tower-defense
+Architecture: i386
+Version: 0.1.1
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1187
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
+Filename: pool/main/bimvok-games-tower-defense_0.1.1_i386.deb
+Size: 553340
+MD5sum: ed8acc3b0f4867cf5fd4328c4cf69db5
+SHA1: bde6571c89ea49119dbd9b7e0bc7807dbebaf203
+SHA256: 895f1aa6bd86ac4ef0a4182099a748627a7fc0aa3f1a88cd6dcd178117eb2cf1
+SHA512: f2d0b27e1f9328e5188eaf575c0c78a0f234499ba934378e268a566fa9570d98408033ff8b9e164d9c5b16f245b9c60cd40280bb16173e90475ba1841e1e2485
+Description: Tower Defense: Tank Assault — Bimvok Games
+ Défendez la base contre un flux continu de tanks sur des cartes générées.
+
+Package: bimvok-games-wizard-survivor
+Architecture: i386
+Version: 0.1.9
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1643
+Depends: libc6 (>= 2.35), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
+Filename: pool/main/bimvok-games-wizard-survivor_0.1.9_i386.deb
+Size: 969112
+MD5sum: 8814920493b4cb260e92108ca8365010
+SHA1: b2999f568f40dab9996be8852ba832224839a8cf
+SHA256: 3c206ed66e43952cf17053a145f2dbbeae661b86562591d2411da01f68126e2f
+SHA512: e3d8de56a0a7d5c855bd45ae45d9c0f62890e9df804c746b4cf0a67a56d78794f4782bf554e589f3e06d83cd050a91b74334e1ca594f3b3286954fd4e01a805e
+Description: Wizard Survivor — Bimvok Games
+ Explore un royaume magique au clavier ou à la manette et trouve des trésors.
+
+Package: bimvok-games-yams
+Architecture: i386
+Version: 0.1.9
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 2283
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
+Filename: pool/main/bimvok-games-yams_0.1.9_i386.deb
+Size: 1066440
+MD5sum: 7a0d7fd40b669be9f66fcc59ad126e46
+SHA1: 71830fcf44a1f7213753c3f602e6e80cf64aa5ae
+SHA256: f33745359afcfb8622a8189c8f15c0f948c5a1e0f1bc745d8c6a6171e367712c
+SHA512: 2f099181a246dbdfcb6d68cec37b8f474ab2ef0eb03894351ecc7e5f6b3ca10c74f5fa8b325ed186d93538a25dadd265b035f0467ef2ad0ec0e2a70841a6b696
+Description: Yam's — Bimvok Games
+ Yam’s à cinq dés en solo, à deux sur le même PC ou contre l’ordinateur.
