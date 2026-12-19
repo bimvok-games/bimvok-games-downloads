@@ -627,17 +627,17 @@ Description: Yam's — Bimvok Games
 
 Package: bimvok-games-valdergan
 Architecture: amd64
-Version: 0.1.1
+Version: 0.2.0
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 1234
+Installed-Size: 1260
 Depends: libc6 (>= 2.35), libgcc-s1 (>= 3.0), libsdl2-2.0-0 (>= 2.0.14), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
-Filename: pool/main/bimvok-games-valdergan_0.1.1_amd64.deb
-Size: 495104
-MD5sum: 55f2e6cf4313d5588d388882932672de
-SHA1: 8bb20da06f296ad4cfd3e8397f140edba22e33c6
-SHA256: 7b32ef54c648b83b76df90ca11eebcb72e0a2e9a903faaf7eb4fefc972166207
-SHA512: 214074c8c6ec6f94651c4913cd75a62395a6f9352a689ccf8efca9eb33e14095df629b2dfce0036e5549dc4283b9032e187533c367a814644e631352ecfdf99e
+Filename: pool/main/bimvok-games-valdergan_0.2.0_amd64.deb
+Size: 524052
+MD5sum: c857080e5dcdea1760387594ef04f19c
+SHA1: 905b7b92589c5a3f6e43a0d156709f226bbc93a2
+SHA256: 43eedd41c251a5260543631aae9d2238a1aeb46b5b64684b291e35b454c1f49b
+SHA512: 02bc8ad027cb289d50276e7588be48836b4aee0c9dac57cedd82b1911b5a3ed96cdc2c4150c1586c2334bef712c564d1ccd3d81318631b90c0deda6320c9bf2b
 Description: Valdergan — Bimvok Games
- Explorez une île en 3D à pied, en voiture, en bateau et dans les airs.
+ Bâtissez vos bases et explorez une île en 3D, à pied ou à bord de 13 véhicules.
