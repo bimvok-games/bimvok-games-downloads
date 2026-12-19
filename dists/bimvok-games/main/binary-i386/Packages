@@ -14,18 +14,18 @@ Description: Signing key and APT source for Bimvok Games
 
 Package: bimvok-games-belote
 Architecture: i386
-Version: 0.1.8
+Version: 0.1.9
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 8454
+Installed-Size: 8470
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
-Filename: pool/main/bimvok-games-belote_0.1.8_i386.deb
-Size: 3842360
-MD5sum: 2d2c1b6eb34346485cbe0818ebe2642b
-SHA1: 96383aa1583247e9def6d8e7ccc35d500080232e
-SHA256: 4c5a88cfd0b02e4a2ca27b45e92a189f12889aa2c48023bb9084813258063314
-SHA512: 20c806d8d22f37a74fcb9f5b0a38878de09318618d8c7fcb2c335c5dccbf970eea066043a640b521e69ce5fde7b6bcfc1c8e146cf51be4e0dd0fdf009563bde7
+Filename: pool/main/bimvok-games-belote_0.1.9_i386.deb
+Size: 3845024
+MD5sum: 2333fabb3cb7925293b7e486cb4fd476
+SHA1: 9458891426e37df13e068ca398fba91b1d50e569
+SHA256: 89499c8df67f6bee931a7485523a755a0aae24ec08394354b8800f12e043b2b5
+SHA512: 31317fd62c800a2b02469e636846c561e609c9f14a27cc1ebd010a7ea36f5a1f13e3b0b442e5cf7f781992f0a23dc8fa3c9d737ac5e9d8f3dc5d27c5756fc309
 Description: Belote — Bimvok Games
  Jouez à la belote classique avec un partenaire et deux adversaires virtuels.
 
@@ -103,35 +103,35 @@ Description: Dart wheel — Bimvok Games
 
 Package: bimvok-games-dominos
 Architecture: i386
-Version: 0.1.8
+Version: 0.1.9
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 2618
+Installed-Size: 2406
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
-Filename: pool/main/bimvok-games-dominos_0.1.8_i386.deb
-Size: 1068496
-MD5sum: 46a6ae7e76c007277c167fe2146d9eb8
-SHA1: f79d64385497126265129814860ba0d9903bf19e
-SHA256: 44cbc6b6afd7f30711aaaa83f90efb36a2fc9ebd73a2885807324ec26510d819
-SHA512: 60c5740bfd660560a3216cf6649c3ac2749ccd0a54609989dfaf0f21bf210e7e22e1bf299a0a5f0f26908816ec7ea8143a45db54e549d809fb094b09687da166
+Filename: pool/main/bimvok-games-dominos_0.1.9_i386.deb
+Size: 1206104
+MD5sum: 7d4969b0651f866c948fa646fdc6170a
+SHA1: aa69d7889b66d658f9ac081f2f72e2e808e3545f
+SHA256: 17859a10c06d5380941097dbe036f66552fcb8f980fa1fbad8b6eb3e0a07fd33
+SHA512: 0ae8adda01b9484c7ce325a2e982d43b7915a8698a7b76d73a42e02e84f00cd01bcd5b0448b147224fbdeb3ef08b5c62775adfa5b7951a4cb677ab7d6baf9cb9
 Description: Dominos — Bimvok Games
  Dominos double-six avec pioche, manches et trois niveaux d’adversaire.
 
 Package: bimvok-games-duo-de-route
 Architecture: i386
-Version: 0.1.8
+Version: 0.1.9
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 1044
+Installed-Size: 1056
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
-Filename: pool/main/bimvok-games-duo-de-route_0.1.8_i386.deb
-Size: 418544
-MD5sum: 4dc8dc9180f4c719e87f63e8803b0a4e
-SHA1: 644adcfb3e47e4e994b8b99807aa8db4d8f754d2
-SHA256: 5ef0d8d55fd0882a5d997bc0e476b32878b237a2ed132df184051d59cf1abe4a
-SHA512: 1bdeb5b6b46de6b811a8112cf69c48917133f7eeadaee5f2f8a7bc33401a37cc711b05844ee23328c839287848ac79dbe1e4385815425dd8bf3004015d39bcda
+Filename: pool/main/bimvok-games-duo-de-route_0.1.9_i386.deb
+Size: 422472
+MD5sum: 42d0841dfc3b2cde525be083fc8fd461
+SHA1: 2b36dce39d857395e954c9d271f00d572d74d782
+SHA256: 0ba04a1a8ee1c14524dde14911130bc3b98d77e397a2a4fb710009b9c89e4894
+SHA512: 8885fe4da20ec7fb76ceaaa8e65426b6137f4081414de4c2430f72c29d3b9f6eb827fc3d22aace848654c4143d766dcc5c8df552dbb0d393082e22cf6c35b0ae
 Description: Duo de route — Bimvok Games
  Pilotez deux voitures, prenez chaque anneau et évitez les carrés. Jouez seul ou à deux sur un clavier.
 
@@ -317,18 +317,18 @@ Description: Sokoban — Bimvok Games
 
 Package: bimvok-games-solitaire
 Architecture: i386
-Version: 0.1.8
+Version: 0.1.9
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 8405
+Installed-Size: 8417
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
-Filename: pool/main/bimvok-games-solitaire_0.1.8_i386.deb
-Size: 3761464
-MD5sum: ecdf48f7de61edb833a0769682a53e29
-SHA1: abf56b12c96452ccd43bc9152edd762d4eb80eed
-SHA256: 40f3ce8fb142bad4af99918633ab3050b74814ff00a1c197f785f0fb018e2a8e
-SHA512: 0ff2a13cb77ca3367832a31c5674429b370310fc33778ed3220d71b53d29bc85a6c07a1ee69774e3fef613fb683f48fb6298d7bbf1dcf3febbe196476943734b
+Filename: pool/main/bimvok-games-solitaire_0.1.9_i386.deb
+Size: 3764808
+MD5sum: 119d6172dc77946cfe6bba40ec3a5ebb
+SHA1: 6dbe2091f3b17f209c1a6b8628db7648978c0a06
+SHA256: 6b57346f686f4d88d2a4bfa97d8a8837508220b36906dfdea6a0c049d570cd36
+SHA512: e6fb7998feaabac618b5f8a0dd2963cf690c8e04a3faac42fc711cb4c3fe53ba9624f271fc8671449781131cb4350540773fed93b29c22d55045ea51586c4acb
 Description: Solitaire Klondike — Bimvok Games
  Retrouvez le solitaire classique avec tirage à une ou trois cartes.
 
@@ -474,17 +474,17 @@ Description: Wizard Survivor — Bimvok Games
 
 Package: bimvok-games-yams
 Architecture: i386
-Version: 0.1.8
+Version: 0.1.9
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 2343
+Installed-Size: 2283
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
-Filename: pool/main/bimvok-games-yams_0.1.8_i386.deb
-Size: 1042112
-MD5sum: 09ce1999555f904f87a6f7461952b77d
-SHA1: a40ef62f259be18a5eac679ae43b77b8139cc40b
-SHA256: 3467d99234e8c92da388a96d6c0434243b5cc65983f63cee96d5cb1ba484497f
-SHA512: 3408ba942fd877661291143f6d1697c62ff6955ae09f06e3bc90ea121553749e1522870c7f1d9b7cfd222b7a4513c43418749b9e952d7ee51523d651a5078c07
+Filename: pool/main/bimvok-games-yams_0.1.9_i386.deb
+Size: 1066440
+MD5sum: 7a0d7fd40b669be9f66fcc59ad126e46
+SHA1: 71830fcf44a1f7213753c3f602e6e80cf64aa5ae
+SHA256: f33745359afcfb8622a8189c8f15c0f948c5a1e0f1bc745d8c6a6171e367712c
+SHA512: 2f099181a246dbdfcb6d68cec37b8f474ab2ef0eb03894351ecc7e5f6b3ca10c74f5fa8b325ed186d93538a25dadd265b035f0467ef2ad0ec0e2a70841a6b696
 Description: Yam's — Bimvok Games
  Yam’s à cinq dés en solo, à deux sur le même PC ou contre l’ordinateur.
