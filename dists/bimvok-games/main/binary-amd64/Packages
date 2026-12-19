@@ -31,20 +31,20 @@ Description: Belote — Bimvok Games
 
 Package: bimvok-games-bouncy-ball
 Architecture: amd64
-Version: 0.1.11
+Version: 0.1.12
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 1609
+Installed-Size: 1623
 Depends: libbox2d2 (>= 2.4.1), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
 Conflicts: bimvok-games-constellations
 Replaces: bimvok-games-constellations
-Filename: pool/main/bimvok-games-bouncy-ball_0.1.11_amd64.deb
-Size: 1013676
-MD5sum: 89d4ab159da7447fcdc71ce4510e533a
-SHA1: 90aa109c1dadcdc336cb1c378bdc2b4fefdff94a
-SHA256: 08382b278fbd66b45f01e4f59fdb929edd15ad6bf832488b018a7deb0f4046e2
-SHA512: 536757623fa6d1a794beea26871b3f3ce9621f1afc2db625daa3bf0f778b4e96f79d292a03b6a1bc20cc7a59b6d7cf8906ff1f27f5095e05a26126fbd0063761
+Filename: pool/main/bimvok-games-bouncy-ball_0.1.12_amd64.deb
+Size: 1017700
+MD5sum: 288e0e15fb765ecbdbeaf3b1f23db881
+SHA1: b6c61ae3484eaf5408d0f7ef918527368f16e538
+SHA256: 356639835464aa26ef63ca25f66af5ea68652794ebf2580d742f6cb5834f93e7
+SHA512: 0cd9000e741367369912dc5a8f0addb63037e224136d83098f3f9d3483e023e56b44639d57eae44849486ac17eeeea4c4623879e7cea0fe3b1c1187ef8795d94
 Description: Bouncy Ball — Bimvok Games
  Visez les étoiles dorées et récupérez vos billes dans quatre constellations générées à chaque partie.
 

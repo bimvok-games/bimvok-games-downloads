@@ -5,41 +5,41 @@ Acquire-By-Hash: yes
 Architectures: amd64 i386
 Codename: bimvok-games
 Components: main
-Date: Sat, 19 Dec 2026 09:48:49 +0000
+Date: Sat, 19 Dec 2026 09:51:04 +0000
 Label: Bimvok Games
 Origin: Bimvok Games
 Suite: stable
 MD5Sum:
- d59057a92925a0b920b962b62d39f133            29172 main/binary-amd64/Packages
- ca3e49ae83ac5f14eaf1cc1deee755b8             9566 main/binary-amd64/Packages.gz
- 5fc11cbab8440298c1321bf94ce16b19            29115 main/binary-i386/Packages
- 64375c78c2a627dd2129509a14ca34f1             9549 main/binary-i386/Packages.gz
+ e57dc0d3a152f2aa086aab39c35eb93c            29172 main/binary-amd64/Packages
+ bbb151c0df9929f3b5cf653907f4251b             9576 main/binary-amd64/Packages.gz
+ 0fa38f135189a9d42a1d6d8afba2a3b2            29115 main/binary-i386/Packages
+ 2e54379d31d567c60c4cae86ca2801c6             9551 main/binary-i386/Packages.gz
 SHA1:
- 9b613b93e7215ace0f5f8d19ca43945f68ed394f            29172 main/binary-amd64/Packages
- 54d4e6e4e9f754635e4ed8aa4d1425ee1c4027ca             9566 main/binary-amd64/Packages.gz
- 42e0c879feb4c3fd97293f2c1de0e5ebaf5d9297            29115 main/binary-i386/Packages
- c65f593b65aa18888e9171800c42abe01b9b5a00             9549 main/binary-i386/Packages.gz
+ c8717a74943623b42132c0d5c98af41ecbcf6a76            29172 main/binary-amd64/Packages
+ 34ff981601ad814b6bb3a45c3f173d22b957495d             9576 main/binary-amd64/Packages.gz
+ 31eabf944514da4a3b2d822acc132912be92269e            29115 main/binary-i386/Packages
+ e0f99d71b7538408430e27c3bd4509bbfb5f4cbc             9551 main/binary-i386/Packages.gz
 SHA256:
- b9c46da6ef843751b595ad6466592aff3706e1b5c5d06b79a78167c9e80acc5b            29172 main/binary-amd64/Packages
- bbdb4321cf7cd0951a304b0a69135cde842d1e8d36107c4e78f7d37bfe3dd5ba             9566 main/binary-amd64/Packages.gz
- 3eb30ab36d08285350e1e941ad23bb17b905e4b96e64885625e694c141efd3ad            29115 main/binary-i386/Packages
- 8282656225ab62b11e99d258a20c6e3102b9594b134ad09d01dd173fb34c4ba6             9549 main/binary-i386/Packages.gz
+ 9e23f03adfb0883d7249c5da64355add4a25a0d32690ca3a758b885af46a8d47            29172 main/binary-amd64/Packages
+ d94a1117e2288c539e1a198794d507882d720d883b847050cadebafec91f2618             9576 main/binary-amd64/Packages.gz
+ 1d910ffecd92a2f95a3b3b3063e6b1a0e1abaa72182a3655107ca0ac7e699c4d            29115 main/binary-i386/Packages
+ 41c48e6926c14ce0a3ded58832edf20f1efeff8055b97f34506828dc62985e7b             9551 main/binary-i386/Packages.gz
 SHA512:
- bf728352803ad604900c221278e35ea8a8bba904916684f0b89c5f50e6770777a59510157c861b824f1bf5841727d1a822cba7c575c0c0052737c45a6a89fcc4            29172 main/binary-amd64/Packages
- 71f21dbdeeff1b0149160e955766ac9490e5a072d93bd84fa690ee1da6c17bfefb43d9d08f8dfbae003add6e65ff88a2831f00497e943fd804cab1eab98f8318             9566 main/binary-amd64/Packages.gz
- ee80b766ddbcece5e31d73d20d0a9139358fc8f419034b8b0d6751866a611f10dd2badd57501b2275e5c2a6afbff0dd83b01a7dc3fad37fac7017b7bb034f4a6            29115 main/binary-i386/Packages
- 42134b03ff709a751abbed18e1656fd661b840315fac790ceeb05213eac19c3a0e82a42e988a425edfff457d43759d2c47c5ebeaecc70e16f939fc71f1083cda             9549 main/binary-i386/Packages.gz
+ ef147a2d0b16d4a111fca0989e2d13c17ee565f4e990cfb3724c8839aa30e96a044bdfd7b5b80a1b3f5a8e471ddfbf3bc740516a7f33b10181209c751ca50d8b            29172 main/binary-amd64/Packages
+ a18d4b1f61b592d43c8a58914f07a1284ea82eb04b3e407e25bd900de959c301c6c5ee7308cdc099cbcfacdcde3a620443b0ff6c39a7715a9ea44379316e01c0             9576 main/binary-amd64/Packages.gz
+ 77a1556ead92131b917388a481041f86430f0bfb237f997708da637879c2e77e3d909899c3f8e2c45992c53c43686e255df597996d7972446bee831f863613a7            29115 main/binary-i386/Packages
+ 9c31f83d95b99e5238d2c33e16fae82b169d9044ca4adba7c5109cc2e2d4a18bb63911880ade9f47a081a645144c0f361fade7ec4a9ead9e889fc90a8defbea3             9551 main/binary-i386/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCAAdFiEEVkzlO8F54o2rDCmqmvU3wPgoX6oFAmsmUwEACgkQmvU3wPgo
-X6r5mgv/e1sOh3H7bkf2aalouCtqgB6wYOzRpl+1aGigtg1Blb5YjIlOu3n+hE3t
-spgn7hNySdmuuZPj4xeyB/2xaiTAAGhgkYWmvVNiGh5aFyCXk5C8oAX6PNj3xii4
-nq61g0B8KdMvGGqFlaH3BNUQmSgE3K+/A7WmSUKm2cp87tZw3zHetuDDmX6bvPcN
-Cjtlj8kQnxEPpOmPiQpiMbIN9/FdZKMpTrj4nXBSp7AaJOU9e6I3GYaPrYCQXjJe
-7LNcBcNWMhqp7GZkaWqsSLFLxwETxHVP7w8CTTDwGNt7/B+qnfVFjtk8yWi7VdCc
-yd3WiCHcBlF+A0oFF0IjbJnY8CSPt/+JTQMfTQp2RfbrE7AYWyZKKE24FWg5oSJB
-Rd555ve55XTXq3Q+xS26gwhIapOsfU5FQy+O9ILOKuLvtl0e5NX+JVSy9ojlz/iA
-r5qhwyNEyWoAUID5cvty+pgTR36ksbbsRtcwzxevXrhXytesIIW4aNsZxRKHz6Pz
-mICYJ8sn
-=fE0m
+iQGzBAEBCAAdFiEEVkzlO8F54o2rDCmqmvU3wPgoX6oFAmsmU5gACgkQmvU3wPgo
+X6pUAwv/Tt3T8EfTr8pICWK8By4/nUyh9qaxyD3/JpqQhKTHjIxyu6mNgswQsT+q
+FPqfj2F0XXSFFvS1xlYJZ+xdCcxHkY4DSB6uzKOPkSqiOB8DlERFXG2/vYBa5uCg
+JiwtNI1Iw+6yMYr8WmurU8//7+Hfre7k7o6LLnouKDtlWs6t5imkX1bxVM0o/y3p
+P19Xh7jly5z4s3+44cH4qfquVzceY4NYfZivjr/BHlUWhVIJbK9t36hvZTe+Dlka
+8u5OcH5zjoiZZKyL7JjBTrAY2FeOUc59P5r5SwS+lV5aRjSpq7yBU9Yfu0hY5ea1
+foeFB+kbzyTbsWdn/namBKVt4QKLhN1StuBj3RdhaQgwsNjZ7w3GZqcNHRyZxcue
+/otk0iVv7gVvtZt4Bdu85HmYhwRV4P0iG+VGUk9Tjd35AWzWVhATs5teSkWXLymK
+pWaoQOGTbmY67UHH2IOqk3yK3aZpWEnxRTQN6zZ1NM3oGCUqByIEVla7cvwYG9GK
+OvN7K50o
+=Q6V+
 -----END PGP SIGNATURE-----
