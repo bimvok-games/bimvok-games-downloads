@@ -624,3 +624,20 @@ SHA256: f33745359afcfb8622a8189c8f15c0f948c5a1e0f1bc745d8c6a6171e367712c
 SHA512: 2f099181a246dbdfcb6d68cec37b8f474ab2ef0eb03894351ecc7e5f6b3ca10c74f5fa8b325ed186d93538a25dadd265b035f0467ef2ad0ec0e2a70841a6b696
 Description: Yam's — Bimvok Games
  Yam’s à cinq dés en solo, à deux sur le même PC ou contre l’ordinateur.
+
+Package: bimvok-games-valdergan
+Architecture: i386
+Version: 0.1.0
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1203
+Depends: libc6 (>= 2.35), libgcc-s1 (>= 4.2), libsdl2-2.0-0 (>= 2.0.14), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 13.1)
+Filename: pool/main/bimvok-games-valdergan_0.1.0_i386.deb
+Size: 473468
+MD5sum: f8496ec45a55232445190ad0271ed228
+SHA1: 0f9d6a7fdcd6f8a1f10d91e1281e0f93d359a9a1
+SHA256: 80a540fc1df291a1e57730bffb2ed5491dc324b42c33f1cdeaaf22a606cb3a0c
+SHA512: 1550f30e34b1f6cda21a7583ea8a18a3b51c7c40085dfadf93a056ab21ebbb9647881640d1474750cda5ed14f7ac35823c8a4f31c8fca524366e8e3264318377
+Description: Valdergan — Bimvok Games
+ Explorez une île en 3D à pied, en voiture, en bateau et dans les airs.
