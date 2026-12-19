@@ -188,7 +188,7 @@ Description: Hungry Fish — Bimvok Games
 
 Package: bimvok-games-jump-jump-jump
 Architecture: amd64
-Version: 0.1.11
+Version: 0.1.12
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
@@ -196,14 +196,14 @@ Installed-Size: 1946
 Depends: libc6 (>= 2.29), libgcc-s1 (>= 3.0), libsdl2-2.0-0 (>= 2.0.10), libsdl2-ttf-2.0-0 (>= 2.0.14), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
 Conflicts: bimvok-games-phare-des-nuages
 Replaces: bimvok-games-phare-des-nuages
-Filename: pool/main/bimvok-games-jump-jump-jump_0.1.11_amd64.deb
-Size: 748156
-MD5sum: 387a99fd1111bd3220b6b16fa2edba00
-SHA1: 779958a74a8730d3c6f8e7257cac160bdcb8b5e2
-SHA256: 7c73625940cb8937f2c1e0d5aeb010f501efdfa780b4a53d8e40590b5d24250e
-SHA512: 9e5ed96380cb653a88a28b51b4ae44fe6db2d39bf2ba6d9f99504d52ac45f8231305ad324863e58af9250c3b040beb1629220dbf7d61aa2e35069a03d422e151
+Filename: pool/main/bimvok-games-jump-jump-jump_0.1.12_amd64.deb
+Size: 750932
+MD5sum: 9921239aa33928c4c4212ad881951554
+SHA1: e4a879b7bad50d536da15a50b285f0ef48d67bd8
+SHA256: 7cd7e505f506ba1ae0ecfab67507e44e5980226755ea38b7bf65b7671dae7db3
+SHA512: 0f841eb46a633d43deed2d660c7b944701782d3752b6da11ab18d329016c41b375becab8a35a837c418e99666e042d4664201321ce372ac6c00494a8336b19b1
 Description: Jump, jump, jump ! — Bimvok Games
- Grimpe de nuage en nuage avec des sauts automatiques, des trampolines et des jetpacks.
+ Saute de la prairie aux étoiles à l’aide de tremplins et de jetpacks.
 
 Package: bimvok-games-launcher
 Architecture: all
