@@ -245,20 +245,20 @@ Description: Pinball duel — Bimvok Games
 
 Package: bimvok-games-pinball-versus-lava
 Architecture: i386
-Version: 0.1.8
+Version: 0.1.9
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 990
+Installed-Size: 1006
 Depends: libbox2d2 (>= 2.4.1), libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
 Conflicts: bimvok-games-faille-ambre
 Replaces: bimvok-games-faille-ambre
-Filename: pool/main/bimvok-games-pinball-versus-lava_0.1.8_i386.deb
-Size: 399272
-MD5sum: 09c1c25590c1548d0004f06d554773ff
-SHA1: af41e0d9c3e83ce5b8fb1594609a7ed470a01a63
-SHA256: f7627ee2fa149905507d6593943bd356d7fc75793443db8efc6e870993d786da
-SHA512: b5f42bd91179456ee06a0613a27c34c581dd918245d6b48d80b631adb879ca63f72c30549402b35dfa3f064f49ba507a36335a3de7c59dbc87ecac5d2aed11c3
+Filename: pool/main/bimvok-games-pinball-versus-lava_0.1.9_i386.deb
+Size: 405824
+MD5sum: 9c7bfd48016a75c7987b6e8e916f7907
+SHA1: 51309e6223dd9210fa5a5f18e9149a63e58d1a44
+SHA256: 53bd17d90dd1d7922126947c207db2839b5ae5c402da76809a2845f375c881f1
+SHA512: a352b6e924b3bd185b215662bb7d61dc2e95ca4670f9dc51d147ed93c3fe017ef3e55a52cfe7176873e4a588ba5d7b90efbc02fea5935ce073b1b0ad1d4ade56
 Description: Pinball versus Lava — Bimvok Games
  Propulsez une perle d’ambre d’étage en étage et battez votre record avant que la lave vous rattrape.
 
