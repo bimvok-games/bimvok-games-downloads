@@ -330,6 +330,23 @@ SHA512: bb71e0a0474a12d95358466ed1c327f8a528195699c52b8bf5876f2d6f2b68b78508cc57
 Description: Pipe Puzzle — Bimvok Games
  Orientez les tuyaux et faites circuler l’eau dans des réseaux sans fuite.
 
+Package: bimvok-games-plinko-clicker
+Architecture: amd64
+Version: 0.1.0
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1400
+Depends: libbox2d2 (>= 2.4.1), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
+Filename: pool/main/bimvok-games-plinko-clicker_0.1.0_amd64.deb
+Size: 789036
+MD5sum: f97287426f3ffcb1f889a3de282aaaa8
+SHA1: 4da1ae568db3a3369cfbd3c421125e5b0f637f6f
+SHA256: e0505c0c47e5b4c15158fde205c921c407a6966feb98224dcb6c1ef4d38b6b30
+SHA512: 6ca7174edc001cef3fc2c14db23ab5ecbd271c5e2dc7c0119799ab915131c5af961a1fd56df75f126c05ef074f7b40ad64202ea17642e510d159ef1ab2b79a42
+Description: Plinko Clicker — Bimvok Games
+ Lâchez vos billes et transformez les picots de la fête foraine en sources de crédits.
+
 Package: bimvok-games-pong-hockey
 Architecture: amd64
 Version: 0.1.11
