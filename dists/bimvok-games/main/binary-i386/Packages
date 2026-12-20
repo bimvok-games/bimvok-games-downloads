@@ -169,6 +169,23 @@ SHA512: 4de5735ae9ac088078963bba8608702b97e7b2cd16b74f84ef4b5f72030a18aabb2a0997
 Description: Échecs — Bimvok Games
  Affrontez quatre personnalités de Rodent IV ou jouez à deux sur le même PC.
 
+Package: bimvok-games-football-cars
+Architecture: i386
+Version: 0.1.0
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1099
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
+Filename: pool/main/bimvok-games-football-cars_0.1.0_i386.deb
+Size: 438340
+MD5sum: 685090014d7d8d2630591393dc622cee
+SHA1: 4ea592f4ed3ede237c851f8082fde059ba3115e6
+SHA256: a1c8079f4c41a392057f9870ca3406e772877cde1c99529e19b7ef8465594064
+SHA512: 9a5bea3f6aba9db784208731024830add367184c3ee3d2e0f49217333ac592fb2af12dc79abf9d9e5a54cc1dd927c8410ce5668e80962deb232c09ede43b26d4
+Description: Football cars — Bimvok Games
+ Foncez, sautez et marquez au volant sur les toits de la ville. Match solo, duel ou coopération à deux.
+
 Package: bimvok-games-football-team
 Architecture: i386
 Version: 0.1.0
