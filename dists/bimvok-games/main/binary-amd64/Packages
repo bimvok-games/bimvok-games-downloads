@@ -468,6 +468,23 @@ SHA512: 1eaebfc5a0798fb75cf4dde03f4227e74aecaa52060a4a208b32cd0813855c64ad4a636e
 Description: Reversi — Bimvok Games
  Encadrez les pions adverses pour les retourner et prendre la majorité.
 
+Package: bimvok-games-simple-metro
+Architecture: amd64
+Version: 0.1.0
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1052
+Depends: libc6 (>= 2.35), libgcc-s1 (>= 3.0), libpng16-16t64 (>= 1.6.46), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 13.1)
+Filename: pool/main/bimvok-games-simple-metro_0.1.0_amd64.deb
+Size: 415904
+MD5sum: 8d5239a50e2d57399fa27491826133e6
+SHA1: a9578dd44776a6c13f35c0dbd9bfb5fdd2913011
+SHA256: 41c3ef1d6a0b194bf1a2b653163dae5bad46eb351eeb59088af76d679f008b62
+SHA512: 63a7a715260d5525d8d269dca2a209588e4e310ed3e1aa857c76ac75920cb868e3fe2164175065b908ad3c7417f271808e7df8275636040997b096bbc041ad4a
+Description: Simple metro — Bimvok Games
+ Tracez des lignes de métro et organisez les correspondances dans une ville de nuit.
+
 Package: bimvok-games-sokoban
 Architecture: amd64
 Version: 0.3.0
