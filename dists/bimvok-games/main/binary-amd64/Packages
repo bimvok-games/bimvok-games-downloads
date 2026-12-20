@@ -222,6 +222,23 @@ SHA512: 9b90191bdf01a6bfbf031bbd289d090da51f6f9ef6476fc0d556a9377439181ff6f12b86
 Description: Jump, jump, jump ! — Bimvok Games
  Saute de la prairie aux étoiles à l’aide de tremplins et de jetpacks.
 
+Package: bimvok-games-kart-rush
+Architecture: amd64
+Version: 0.1.0
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1057
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
+Filename: pool/main/bimvok-games-kart-rush_0.1.0_amd64.deb
+Size: 427984
+MD5sum: 423de5bedfaab41e995ab5a19cd5f552
+SHA1: b03e5a3e44aef968ecba90475d9c16a46f5ecbe3
+SHA256: 64e94fe3b8120b947bf1af2657320bb136bb994224c777e82fce24b53afad8de
+SHA512: ab5e98dfec3b59d29c37fb927a4fafcb0fc724f915c986ef3510752684b4862f094ef1a4667b249e1f11120e141f5d676b304eeda85e86073059a73c80b2721c
+Description: Kart Rush — Bimvok Games
+ Six pilotes, trois tours et un looping au-dessus de la mer. Glissez dans les virages pour gagner un turbo.
+
 Package: bimvok-games-launcher
 Architecture: all
 Version: 0.1.16
