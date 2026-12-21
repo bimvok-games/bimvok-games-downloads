@@ -307,6 +307,23 @@ SHA512: 48dcdcd8b89f40b832dfbf352a0d6dcb309372ebed2a1ae40fb6dcefa304c6f0e2012bc6
 Description: Memory — Bimvok Games
  Retrouvez les paires à votre rythme, seul ou à deux sur le même écran.
 
+Package: bimvok-games-paint-arena
+Architecture: i386
+Version: 1.1.0
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1391
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libsdl2-2.0-0 (>= 2.0.14), libsdl2-ttf-2.0-0 (>= 2.0.15), libstdc++6 (>= 13.1)
+Filename: pool/main/bimvok-games-paint-arena_1.1.0_i386.deb
+Size: 517508
+MD5sum: ad35999d7954331478d34467d7a198a9
+SHA1: 9de618e7c7c710c2aa26ed1dd4bb951f4cbe0ea2
+SHA256: a1d4d2ee84dd2ade989c9bb1b0b42fa00065ae1d9c0400a850bc7d7e5d1ba19b
+SHA512: c6a60f4475d1901238c83032ac4c817e88b4d71a6d5840ffa96225a2b46d2877992c9fa976deda2313fca96fd3655b544de7e995f903e91c4bc1f54ca613a614
+Description: Paint Arena — Bimvok Games
+ Jouez au paintball en équipe dans trois arènes 3D futuristes.
+
 Package: bimvok-games-pinball-classic
 Architecture: i386
 Version: 0.3.0
@@ -709,20 +726,3 @@ SHA256: 46e6c6ec88e633ffb37f10863caaf27207b09c813084fab0e5d7dce16ead11cb
 SHA512: 6add295e08802c3d96464cb2781ebc4067cf8d570ef9ae59340288877fd3678cd2b6d07d4c258c9dfbd7fe64f31634b7b00620fca2d8e066af429a96d7fbd033
 Description: Yam's — Bimvok Games
  Yam’s à cinq dés en solo, à deux sur le même PC ou contre l’ordinateur.
-
-Package: bimvok-games-paint-arena
-Architecture: i386
-Version: 1.0.0
-Priority: optional
-Section: games
-Maintainer: Bimvok Games
-Installed-Size: 1209
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libsdl2-2.0-0 (>= 2.0.14), libsdl2-ttf-2.0-0 (>= 2.0.15), libstdc++6 (>= 13.1)
-Filename: pool/main/bimvok-games-paint-arena_1.0.0_i386.deb
-Size: 453016
-MD5sum: 7c2334bd904e6920d7bcd4d12f411baa
-SHA1: cbe515a157318c0d0beb0e8f4b055ba16bf8fdd0
-SHA256: 4cadccef37ed98e16e2ca3a4b919007dc71e6e24becbbe84987b61919916af40
-SHA512: 09caa5673583228c045f3247bd8b813cc69f37ec6c2bf93f0df36c74157cd34c8135c18aea69046039fe60881a4fff2fe18429257a35f7464342017e38341086
-Description: Paint Arena — Bimvok Games
- Jouez au paintball en équipe dans trois arènes 3D futuristes.
