@@ -676,6 +676,23 @@ SHA512: db6c3a7e963f8ed13ea4fd66ff47499274df34fb9c1d42d869f0c7a680fad2efa50b88e0
 Description: Tower Defense: Tank Assault — Bimvok Games
  Défendez la base contre un flux continu de tanks sur des cartes générées.
 
+Package: bimvok-games-unicorn-dreamland
+Architecture: amd64
+Version: 0.1.0
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1318
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.14), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
+Filename: pool/main/bimvok-games-unicorn-dreamland_0.1.0_amd64.deb
+Size: 610148
+MD5sum: 9341b294522c037adb35425b30af1109
+SHA1: 98fad9918f214abb030fc896be3c6185da5d9995
+SHA256: 32a6f28ff7e2c5dc18ee838cfc3df89e8b3a60e8ab993abf2d6fc2228b412868
+SHA512: 631a0232c6782612e015ff1a36d52e2d5678512ddff4213530e8df1db61e3afcce23cdcef7fea2816b4232814fde51519fa92922edda58c3248294e6b644ba21
+Description: Unicorn Dreamland — Bimvok Games
+ Promène-toi à dos de licorne, de la mer au sommet de l’arc-en-ciel.
+
 Package: bimvok-games-unicorn-hide-and-seek
 Architecture: amd64
 Version: 0.1.0
