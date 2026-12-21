@@ -712,18 +712,18 @@ Description: Valdergan — Bimvok Games
 
 Package: bimvok-games-wizard-survivor
 Architecture: i386
-Version: 0.3.1
+Version: 0.3.2
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 4688
+Installed-Size: 4668
 Depends: libc6 (>= 2.35), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
-Filename: pool/main/bimvok-games-wizard-survivor_0.3.1_i386.deb
-Size: 4013356
-MD5sum: 665c55cb2046342d087b3a46230c7f59
-SHA1: 76c3b7e86417ff4b69ee749f11fa4d9e398b308f
-SHA256: fba339241c365b32d692b4edfddce2162f6af9fe96539450bf942e08cf376d0e
-SHA512: 7eaa9b2c1f7ef741db693f4265f9da489cde94ba3d0e8e7b2b7144ee5debcd3c64b84efb336aed913f1077f8121bfdab3640ba3fa539cc053e46b306d03c32ec
+Filename: pool/main/bimvok-games-wizard-survivor_0.3.2_i386.deb
+Size: 3992524
+MD5sum: 03488f2b0b70b5b828613be6cb06b093
+SHA1: d725440e1edfd864a1a1ec074c104aaabfda2cb1
+SHA256: 42d74349f766dc0ef2550863c322384de2c2f7d176da1646d99d376ea5296068
+SHA512: f5e5c899a3d407c2837f981a2a6fd23e3384343bfe652c245631b9445259b091426b88483abdf09925581e3ddef46b04d285b59f8509ae06955db2726fa1b296
 Description: Wizard Survivor — Bimvok Games
  Explore un royaume magique au clavier ou à la manette et trouve des trésors.
 
