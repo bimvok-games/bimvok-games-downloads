@@ -661,18 +661,18 @@ Description: Tower Defense: Tank Assault — Bimvok Games
 
 Package: bimvok-games-valdergan
 Architecture: amd64
-Version: 0.3.0
+Version: 0.4.4
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 1526
-Depends: libc6 (>= 2.35), libgcc-s1 (>= 3.0), libsdl2-2.0-0 (>= 2.0.14), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
-Filename: pool/main/bimvok-games-valdergan_0.3.0_amd64.deb
-Size: 615492
-MD5sum: 198a48fc8ce5887acdc5476a36c18478
-SHA1: 60efddafd5b8a1239791ae25996d2d57661f7cfd
-SHA256: 6f447a6645fb2a3bf0c91c694215faa2a375d2c973522817e7488f7c42b5a6d7
-SHA512: 5b74bc4af20d605d87662fde0f4572ad952bc88f28013916a53bfda90416fd1f16d8acf0a807ad4d809f2d81c2788e2d90b2b2070ec3ecf49396e8a037dd6a7f
+Installed-Size: 2388
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libsdl2-2.0-0 (>= 2.0.14), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 13.1)
+Filename: pool/main/bimvok-games-valdergan_0.4.4_amd64.deb
+Size: 936092
+MD5sum: 9b54bb6b187cf4f5f6d8cf8f6760e4c3
+SHA1: c72f802908d66f4f83d47f81d84ab2f9f798ad81
+SHA256: 5ac99308441d8df7bb7c6eedd2d99bbb2f5388cdf438497b2165adbf2d17fdc8
+SHA512: c1f11ef4342858bce503a3d729325b1faf41f1c294ecc607eb5d4d09cc8a241e7f47a943d123c2ce596d5dd90391ddeb89ba4fc53c6dcf667f8e074b8ae786b6
 Description: Valdergan — Bimvok Games
  Bâtissez vos bases et explorez une île en 3D, à pied ou à bord de 13 véhicules.
 
@@ -726,4 +726,3 @@ SHA256: 996400790141fe50d461e1384075012c380c292273babe8ed29587880adc5b8d
 SHA512: bf04af7fce48cc99742cee72c2d68816e6f72613cb9b6a11ff30d78f80391ca39eda7a6ef83679500e1dd9463f824bb2b5425ac9e9dd3ddbae6b5675177ad9cc
 Description: Paint Arena — Bimvok Games
  Jouez au paintball en équipe dans trois arènes 3D futuristes.
-
