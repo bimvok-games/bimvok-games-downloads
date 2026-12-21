@@ -309,18 +309,18 @@ Description: Memory — Bimvok Games
 
 Package: bimvok-games-paint-arena
 Architecture: amd64
-Version: 1.2.0
+Version: 1.3.0
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 1270
+Installed-Size: 1280
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libsdl2-2.0-0 (>= 2.0.14), libsdl2-ttf-2.0-0 (>= 2.0.15), libstdc++6 (>= 13.1)
-Filename: pool/main/bimvok-games-paint-arena_1.2.0_amd64.deb
-Size: 515228
-MD5sum: 150fc8c99c4527a2d916f4fbcf2819a7
-SHA1: 9568d2eff894f77924a7152a6bed6b3c38210249
-SHA256: 69116a0b7bb1e896cbe8905962f209cc1d93ac202a70024316b32bc7dda22379
-SHA512: 559917c097ae7cdbb03d04766a2f63f9555d05d5aa39556a5a53c5b75850366c7323cf0f58613c5ecf9ceba602485127b1c6062942c6ce31d7c20d5c31929c49
+Filename: pool/main/bimvok-games-paint-arena_1.3.0_amd64.deb
+Size: 519452
+MD5sum: 330062a74c2e7dfa0d3ff08c9913c659
+SHA1: 23b7e63f1123d44f673bf347043310517f995438
+SHA256: 30b44fa43c1e3c8b9f74012437bdc01dffb5ec725a5811123ca0c9f6eced6559
+SHA512: a440389e4ad66cda2b3358d4e72f5320dead78bcb1186427c2e8af5e46bafb2b32189150148fb36a94d0474a78f4f10f6c236b7adae9caadd1d0c3488338b9ad
 Description: Paint Arena — Bimvok Games
  Jouez au paintball en équipe dans trois arènes 3D futuristes.
 
