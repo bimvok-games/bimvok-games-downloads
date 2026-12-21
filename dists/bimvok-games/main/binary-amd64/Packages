@@ -676,6 +676,23 @@ SHA512: db6c3a7e963f8ed13ea4fd66ff47499274df34fb9c1d42d869f0c7a680fad2efa50b88e0
 Description: Tower Defense: Tank Assault — Bimvok Games
  Défendez la base contre un flux continu de tanks sur des cartes générées.
 
+Package: bimvok-games-unicorn-hide-and-seek
+Architecture: amd64
+Version: 0.1.0
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 94036
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libpng16-16t64 (>= 1.6.46), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 13.1)
+Filename: pool/main/bimvok-games-unicorn-hide-and-seek_0.1.0_amd64.deb
+Size: 94245334
+MD5sum: ee48f4e2253d3616639ff49462095b61
+SHA1: a500f80a0df1ac82d90c8f7c18161fdb7fd68b1f
+SHA256: 1aa18f91b639acca1e428742d247ba2ff6113760552eb0fb42d759423ea18a13
+SHA512: e2dd841bf3306465b02d6d81c6d394306212d4650efe7a005df42c354b4a7b5a3f48d39b178ecd5b94fd98843fb35ba8870ea3d72ae5380716aa2765f1d2e53f
+Description: Unicorn Hide & Seek — Bimvok Games
+ Retrouvez les licornes cachées dans dix mondes enchantés.
+
 Package: bimvok-games-valdergan
 Architecture: amd64
 Version: 0.5.2
