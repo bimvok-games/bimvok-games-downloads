@@ -324,6 +324,23 @@ SHA512: 48dcdcd8b89f40b832dfbf352a0d6dcb309372ebed2a1ae40fb6dcefa304c6f0e2012bc6
 Description: Memory — Bimvok Games
  Retrouvez les paires à votre rythme, seul ou à deux sur le même écran.
 
+Package: bimvok-games-only-one-will-survive
+Architecture: i386
+Version: 0.1.0
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 1097
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
+Filename: pool/main/bimvok-games-only-one-will-survive_0.1.0_i386.deb
+Size: 458456
+MD5sum: 49e1e03ebc05782a980ee1e9b6e81842
+SHA1: e28e4736c0e56df0a0b5d63d7beb8b73e1fa6f6f
+SHA256: 9b9ce7a42d0dfa8c00c95ce598da837132f211177300dde8c2ddf01644cd43ce
+SHA512: 9ae40bae6edbdf4fb2b338286d9b9ea7e85c8374906ac7e0150de601e7e68e74b63514867a044087a6b1bc4920139fbdca9b0037161a916e0e7a80190b9fe59f
+Description: Only one will survive — Bimvok Games
+ Survivez à quatre épreuves en solo contre des robots ou à plusieurs sur le même PC.
+
 Package: bimvok-games-paint-arena
 Architecture: i386
 Version: 1.4.0
