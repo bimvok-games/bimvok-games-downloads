@@ -222,20 +222,20 @@ Description: Hungry Fish — Bimvok Games
 
 Package: bimvok-games-jump-jump-jump
 Architecture: amd64
-Version: 0.3.0
+Version: 1.0.0
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 2035
+Installed-Size: 6250
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
 Conflicts: bimvok-games-phare-des-nuages
 Replaces: bimvok-games-phare-des-nuages
-Filename: pool/main/bimvok-games-jump-jump-jump_0.3.0_amd64.deb
-Size: 781004
-MD5sum: c0b31d57010930a2d67292c175c48ad5
-SHA1: 621466f4f30b83e5618c1445c388cfafd97a82da
-SHA256: 24c68e4ed5466943c53d1327ffce366d1bd50ef113a0f6c102b57bbf77cfd643
-SHA512: 9b90191bdf01a6bfbf031bbd289d090da51f6f9ef6476fc0d556a9377439181ff6f12b86c6b466328ed06da31c52eacf70f4c736c0ebe3d2b6ca6f02c2a6ecda
+Filename: pool/main/bimvok-games-jump-jump-jump_1.0.0_amd64.deb
+Size: 2082304
+MD5sum: 25eedb1dc306c7e86af03e3aaed68489
+SHA1: e99fe925b65b664439671e52ea1fff7fe7d632f0
+SHA256: e549ebc7be123497d70602101826f607001c7ae933d7fa4395752e7886eaea55
+SHA512: d22b4ba8a0e45df97d4dce5e715a8a87c2c7a69002bdbc267ed6b774d9ba28f65d6c46d612f5b08f1f2f77fbe420b15ba9deb86365e8a15c37748c1d90e4a3c7
 Description: Jump, jump, jump ! — Bimvok Games
  Saute de la prairie aux étoiles à l’aide de tremplins et de jetpacks.
 
@@ -746,18 +746,18 @@ Description: Valdergan — Bimvok Games
 
 Package: bimvok-games-wizard-survivor
 Architecture: amd64
-Version: 0.3.2
+Version: 1.0.0
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 4637
+Installed-Size: 5986
 Depends: libc6 (>= 2.35), libgcc-s1 (>= 3.0), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
-Filename: pool/main/bimvok-games-wizard-survivor_0.3.2_amd64.deb
-Size: 3980600
-MD5sum: d81e00291d19c439a8bce0eadfb64c1f
-SHA1: 0f02166649514e7c9ba24a8cb43296dd11e03235
-SHA256: b2bffa805f280e19508ac7f5eb5593b1fea24e523404430bd576be310e6c4102
-SHA512: 512b88ed18141de708a1c4edbd390b27ee9768e8f792296bac0a2df6904de5cca3d8c99c393733d2890f856013f9d88c6c9a01d5d0d2c52b8e36592e814c867d
+Filename: pool/main/bimvok-games-wizard-survivor_1.0.0_amd64.deb
+Size: 5317196
+MD5sum: 308bdb1dc81a8a3059ecf83508ca6b35
+SHA1: 192db2f76cd2fa2c15c5082b7f95b8db6f4984a1
+SHA256: e7581babc93be40791d0958e478497cfbe6b1ed3e012bfd80472c9aa9d47d991
+SHA512: c3d15b99eab55dc0f11528f0f0bb5547a14e893c9692b10191094b40629c83995c2832d4a95ca0308a56e857ff174919dc8fd17e3b5b5368e0c96ebefdf36679
 Description: Wizard Survivor — Bimvok Games
  Explore un royaume magique au clavier ou à la manette et trouve des trésors.
 
