@@ -188,18 +188,18 @@ Description: Football cars — Bimvok Games
 
 Package: bimvok-games-football-team
 Architecture: i386
-Version: 0.2.1
+Version: 0.3.0
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 2072
+Installed-Size: 2100
 Depends: libc6 (>= 2.35), libgcc-s1 (>= 4.2), libsdl2-2.0-0 (>= 2.0.14), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
-Filename: pool/main/bimvok-games-football-team_0.2.1_i386.deb
-Size: 1220016
-MD5sum: b863117ed9a3afdf911cd5e1a5d3c094
-SHA1: 6d6ebfbe83ecb04bdcc3e19e77d61aba45bdb9cc
-SHA256: df69100e10bc98b07eee04fce885f41b584eae0f63c9eb6b7d747880ae287ea1
-SHA512: 3fa4d4118dd9e010eecaedac67fd055ef1ed8b30c952430892151718e9b089312f60c5f4b3cc7ceab4ccb8ea7461084db102d7c71ecff67cb71f0b27f6e4baf7
+Filename: pool/main/bimvok-games-football-team_0.3.0_i386.deb
+Size: 1230184
+MD5sum: 5d5ecbf1e4d08eba52bad4f577068534
+SHA1: b9dcbc28aee7b39aae06fd6883135063c02d3aa3
+SHA256: 3077785064dd23ca42c17208674975974b9328467f08436acb6c894065fc174e
+SHA512: 62b0a4d5a3ca3b588bba79687e82d2ee7f6433f059d16223092a086906304dedbe37de1e41c6561454f72fcff1c45806ffa11ffb378a4ae5e680d3af40257cd1
 Description: Football Team — Bimvok Games
  Jouez à onze contre onze face à l’ordinateur ou défiez un proche sur le même écran.
 
