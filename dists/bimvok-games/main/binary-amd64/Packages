@@ -188,20 +188,20 @@ Description: Football cars — Bimvok Games
 
 Package: bimvok-games-football-team
 Architecture: amd64
-Version: 0.1.0
+Version: 0.2.0
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 1213
+Installed-Size: 1272
 Depends: libc6 (>= 2.35), libgcc-s1 (>= 3.0), libsdl2-2.0-0 (>= 2.0.14), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
-Filename: pool/main/bimvok-games-football-team_0.1.0_amd64.deb
-Size: 483792
-MD5sum: 9f25c6ce355b89aa3b971b0974b03a83
-SHA1: a64dba616d00713d08fa15ac187c0e82eade5c8b
-SHA256: 481430c84eeffd68bfdd48243382086b1e83a3f422a967112e85a14944921282
-SHA512: 3baa13bf0929382eb34a33a15a8227a9e4700f1d9822e6d110c3defa5193f028b7de7e1157f878cc38103116979028ee6e0311e13f4db0c01b8895a56920422a
+Filename: pool/main/bimvok-games-football-team_0.2.0_amd64.deb
+Size: 502316
+MD5sum: 81e7134a70bc21be9f32f04ba6244ff3
+SHA1: 215b3f09065fd9659b0c7a1cadc7a6cb16cba3ae
+SHA256: 496f4c273bd065b98bf7a120bfdd387e82d9199292e5a655c82667ed7c69d955
+SHA512: 9fb9fcc6afc3757295c12b67d3819b293cf411e00ff57b8091790c9c8fe30b819f393480d8f5f688d5a8d339772c0a725c497c60cd98ea98931ce5b666750292
 Description: Football Team — Bimvok Games
- Jouez un match amical à onze contre onze, seul ou à deux sur le même écran.
+ Jouez à onze contre onze face à l’ordinateur ou défiez un proche sur le même écran.
 
 Package: bimvok-games-hungry-fish
 Architecture: amd64
