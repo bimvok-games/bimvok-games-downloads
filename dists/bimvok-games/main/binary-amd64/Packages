@@ -241,20 +241,20 @@ Description: Jump, jump, jump ! — Bimvok Games
 
 Package: bimvok-games-kart-rush
 Architecture: amd64
-Version: 0.1.0
+Version: 0.2.0
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 1057
+Installed-Size: 1086
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
-Filename: pool/main/bimvok-games-kart-rush_0.1.0_amd64.deb
-Size: 427984
-MD5sum: 423de5bedfaab41e995ab5a19cd5f552
-SHA1: b03e5a3e44aef968ecba90475d9c16a46f5ecbe3
-SHA256: 64e94fe3b8120b947bf1af2657320bb136bb994224c777e82fce24b53afad8de
-SHA512: ab5e98dfec3b59d29c37fb927a4fafcb0fc724f915c986ef3510752684b4862f094ef1a4667b249e1f11120e141f5d676b304eeda85e86073059a73c80b2721c
+Filename: pool/main/bimvok-games-kart-rush_0.2.0_amd64.deb
+Size: 439752
+MD5sum: 68b19329cb3cd79d1fa0fc0a3ee37e1e
+SHA1: a5c3954d9bb7306a7c49aae6c3707329c8aa8d58
+SHA256: 5a2c3cb2ed9bfd59e226fa44075113f7031f7cde5df1739b958c62d7928118d6
+SHA512: 2aaa81781930931b86c23aa5ccb70f9280895392043dc858df12ce7960dbb64152e2d829ea045ac29f39bf7603d15e41c71d0cb97f5bb24345f1736b92a3131e
 Description: Kart Rush — Bimvok Games
- Six pilotes, trois tours et un looping au-dessus de la mer. Glissez dans les virages pour gagner un turbo.
+ Six pilotes, trois tours et un looping au-dessus de la mer. Profitez de l’aspiration et chargez votre turbo en dérapant.
 
 Package: bimvok-games-launcher
 Architecture: all
@@ -746,20 +746,20 @@ Description: Unicorn Hide & Seek — Bimvok Games
 
 Package: bimvok-games-valdergan
 Architecture: amd64
-Version: 0.5.2
+Version: 0.5.4
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 3022
+Installed-Size: 5773
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libsdl2-2.0-0 (>= 2.0.14), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 13.1)
-Filename: pool/main/bimvok-games-valdergan_0.5.2_amd64.deb
-Size: 1161240
-MD5sum: e6d65335987c490acc421793f006d4d4
-SHA1: 40d82083e62578db067761f259a8949bb40d9abe
-SHA256: 822b3555748a4b8063c9ca171c7d563b9a7077a94cfb1c9731a2472e743db348
-SHA512: ac252754d75f3efdcdd757956f1dabb00e25be6bc58e52a541e95ff10119916c49970f3cde6c3cb337e46a288ac653aa9be1f7e844543384124b88f0352da99f
+Filename: pool/main/bimvok-games-valdergan_0.5.4_amd64.deb
+Size: 2201760
+MD5sum: f86c58bddcca5bb1f551b18cb6bab18f
+SHA1: a9e317bce73853d372e6358ed5ae24cba34618fd
+SHA256: 52c26df35c63f219f8bcb6aa9867e7c49105efbd11147ab50e5e50c0d19d6950
+SHA512: 06098ec23ac991390da9d6f1c9d0e23a243221eb66bbd8520e4a67633420cb4c1a6c48b3abd27f9d38db3f47e68086a674db898dc245f0378aeee9d1f05254ce
 Description: Valdergan — Bimvok Games
- Bâtissez vos bases et explorez une île en 3D, à pied ou à bord de 13 véhicules.
+ Bâtissez vos bases et explorez une île en 3D, à pied ou à bord de 14 véhicules.
 
 Package: bimvok-games-wizard-survivor
 Architecture: amd64
