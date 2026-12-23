@@ -273,6 +273,23 @@ SHA512: 63522da9839b36706bae81b7be76c674768d0643d7780ad30d2900244d803b37b29b9b92
 Description: Bimvok Games Launcher
  Download and install games from the Bimvok Games catalogue.
 
+Package: bimvok-games-marine-engineer
+Architecture: amd64
+Version: 0.2.0
+Priority: optional
+Section: games
+Maintainer: Bimvok Games
+Installed-Size: 2030
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libpng16-16t64 (>= 1.6.46), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 13.1)
+Filename: pool/main/bimvok-games-marine-engineer_0.2.0_amd64.deb
+Size: 764204
+MD5sum: 2255905194ca0c7779bf094c33376642
+SHA1: a6120dd7d2037bbbd9f18f1d6f2aedeab8aece00
+SHA256: 9c7705bbf1b05fcdcf9ced6c50e991e51afd6f28809611ef2f2d48015cffa69f
+SHA512: 94a9d818a0bd1665eb7f3b17d7b2fd63806c32ed838e5706a7062492798c9146695a3b67f67b8f5e87298a7bd0d5639245d95c3cf8897f9a61d6d27f541b7363
+Description: Marine Engineer — Bimvok Games
+ Prenez la barre, secourez des naufragés et inventez vos propres bateaux.
+
 Package: bimvok-games-match-3-endless
 Architecture: amd64
 Version: 0.3.0
