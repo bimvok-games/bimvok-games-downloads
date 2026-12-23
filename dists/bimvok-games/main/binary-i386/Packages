@@ -188,18 +188,18 @@ Description: Football cars — Bimvok Games
 
 Package: bimvok-games-football-team
 Architecture: i386
-Version: 0.2.0
+Version: 0.2.1
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 1302
+Installed-Size: 2072
 Depends: libc6 (>= 2.35), libgcc-s1 (>= 4.2), libsdl2-2.0-0 (>= 2.0.14), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
-Filename: pool/main/bimvok-games-football-team_0.2.0_i386.deb
-Size: 509936
-MD5sum: f7334e12ea4dc9a39f52df3566acb95a
-SHA1: 9b8b55ddd6dd26703bc7b97428a7eb6bb63796c7
-SHA256: 62c54996a9cca8659ff6e6c6252a950516f486b369dd7a901393321b8ec9c99c
-SHA512: 8ada0f49508c86b64922341f89438cde2861215634642ca78629e5ec380e55bb93f0a793cc8c72c49698de157e45cf64e8f5057c32a5bbfa8be82e173678862e
+Filename: pool/main/bimvok-games-football-team_0.2.1_i386.deb
+Size: 1220016
+MD5sum: b863117ed9a3afdf911cd5e1a5d3c094
+SHA1: 6d6ebfbe83ecb04bdcc3e19e77d61aba45bdb9cc
+SHA256: df69100e10bc98b07eee04fce885f41b584eae0f63c9eb6b7d747880ae287ea1
+SHA512: 3fa4d4118dd9e010eecaedac67fd055ef1ed8b30c952430892151718e9b089312f60c5f4b3cc7ceab4ccb8ea7461084db102d7c71ecff67cb71f0b27f6e4baf7
 Description: Football Team — Bimvok Games
  Jouez à onze contre onze face à l’ordinateur ou défiez un proche sur le même écran.
 
@@ -326,18 +326,18 @@ Description: Memory — Bimvok Games
 
 Package: bimvok-games-paint-arena
 Architecture: i386
-Version: 1.3.0
+Version: 1.4.0
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 1405
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libsdl2-2.0-0 (>= 2.0.14), libsdl2-ttf-2.0-0 (>= 2.0.15), libstdc++6 (>= 13.1)
-Filename: pool/main/bimvok-games-paint-arena_1.3.0_i386.deb
-Size: 524496
-MD5sum: a9e6ede7039f6942b9efe0dd99c756bc
-SHA1: ba73c6c96c12f465ab80c44516532881db997144
-SHA256: ea58a6cf2c23bcc23214a05203ba57625f7b658963c0b761b16983506e1a1d8e
-SHA512: 3025aaaf484cd51fc49365f40bc0be12c1c56e0bf184ec6e29e552374404eeab969daceebcb286714be850f19e363e2c61d664e5a66605512b15c5e57a95f32a
+Installed-Size: 1664
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libsdl2-2.0-0 (>= 2.0.14), libsdl2-ttf-2.0-0 (>= 2.0.15), libstdc++6 (>= 9)
+Filename: pool/main/bimvok-games-paint-arena_1.4.0_i386.deb
+Size: 637728
+MD5sum: a4e2b4bde4f2267245b0ce98515da4d9
+SHA1: 39fa24b5ffeac53a1878e80fd4ed0348f7e4a089
+SHA256: 2d08a62e459ca52b552614aff592815409d592fa2ae432053da4be0443afdf77
+SHA512: 2b873c85c5e79feac494dc127192e9303e828edc490962b4182ac7c4699e93ea15f28ee467ed424c558fc60c528164d194963e38921aad150dfe4ddf8fa3ee75
 Description: Paint Arena — Bimvok Games
  Jouez au paintball en équipe dans trois arènes 3D futuristes.
 
