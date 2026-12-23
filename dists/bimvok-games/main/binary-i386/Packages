@@ -14,20 +14,20 @@ Description: Signing key and APT source for Bimvok Games
 
 Package: bimvok-games-belote
 Architecture: i386
-Version: 0.3.0
+Version: 0.4.0
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 8486
+Installed-Size: 8567
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
-Filename: pool/main/bimvok-games-belote_0.3.0_i386.deb
-Size: 3853332
-MD5sum: 36a34459f296a6f238cb2234a1b39160
-SHA1: 593bf5dc429e5ae04c154640bacb3db3a9001188
-SHA256: 92b690721c1098e5d8ba52ded4e89419e4b4e1a6221a390bcd242c8972fcc689
-SHA512: 51f78b3a05460ccdbf78517fc48c4c1feaee58e9f7119e4e730eec0b9a2c551c2c3e94e1a6d833538f202b783b2fc14cd760cfb4bffda17bf7a348219fd3a1d0
+Filename: pool/main/bimvok-games-belote_0.4.0_i386.deb
+Size: 3881612
+MD5sum: 8fc1bc97c5ebee43e6efbed03be73344
+SHA1: 347dcd18a9348c6ebec81f5be9f743e824e93252
+SHA256: 9d69ff1498e829ecc6accec405f372a2c6ed19624bc9b91c610035845837d7bb
+SHA512: 5fc1e5bc7ec310916ae0a1993844972a653bc5a8a9af517f5eb39050619e916122013cce2f866c15dd23a1cb25973e250ee0b19581f6c72f0ceabfeaab186da2
 Description: Belote — Bimvok Games
- Jouez à la belote classique avec un partenaire et deux adversaires virtuels.
+ Jouez en partenariat contre deux adversaires virtuels, en partie simple ou en tournoi, avec des conseils facultatifs.
 
 Package: bimvok-games-bouncy-ball
 Architecture: i386
@@ -644,20 +644,20 @@ Description: Bimvok Games Store
 
 Package: bimvok-games-tappy-plane
 Architecture: i386
-Version: 0.3.0
+Version: 0.4.0
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 1336
+Installed-Size: 2848
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
-Filename: pool/main/bimvok-games-tappy-plane_0.3.0_i386.deb
-Size: 680092
-MD5sum: 17aed6e3e66458a4929e691ac4dfa980
-SHA1: ef1babeb2f573fb4f73b9156453fb44be466d1f5
-SHA256: 11fd704c5222324b5133788e31c440cb55a6c4a449daf2029a171312d4f4255a
-SHA512: b4fba3607071e4d768bca21eea10620c21d641e54764951c9def0805cfe3c2188e6a1a6f3ab2872945519455dad084f6dca57a6d566d6e08a7d39b61859dad60
+Filename: pool/main/bimvok-games-tappy-plane_0.4.0_i386.deb
+Size: 2165196
+MD5sum: 934ab5c3c6b6795a4a0c297749f871ea
+SHA1: 5c7f5aebe963a1d471892df77ab5c22ef8e33580
+SHA256: 2a0124f00ba263eeb234a4df76aee365d12524da501e07b2d20a15c897858ccf
+SHA512: ac944bf686b8ba516bc4856393609003135d8ea1949227767e9411f0145bd66450e87b8cbfe5dd338b34bf65cb761ce4d14f3292658b45c50fe2e99679df0d75
 Description: Tappy Plane — Bimvok Games
- Pilotez un petit avion au-dessus d’une vallée. Un clic ou la barre d’espace donne une impulsion, et chaque passage franchi rapporte un point.
+ Pilotez un petit avion entre les rochers. Entraînez-vous au ralenti, puis battez vos records pour débloquer de nouveaux avions et paysages.
 
 Package: bimvok-games-tennis-highscore
 Architecture: i386
