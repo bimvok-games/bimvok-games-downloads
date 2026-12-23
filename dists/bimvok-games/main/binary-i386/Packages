@@ -188,18 +188,18 @@ Description: Football cars — Bimvok Games
 
 Package: bimvok-games-football-team
 Architecture: i386
-Version: 0.3.0
+Version: 1.0.0
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 2100
-Depends: libc6 (>= 2.35), libgcc-s1 (>= 4.2), libsdl2-2.0-0 (>= 2.0.14), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
-Filename: pool/main/bimvok-games-football-team_0.3.0_i386.deb
-Size: 1230184
-MD5sum: 5d5ecbf1e4d08eba52bad4f577068534
-SHA1: b9dcbc28aee7b39aae06fd6883135063c02d3aa3
-SHA256: 3077785064dd23ca42c17208674975974b9328467f08436acb6c894065fc174e
-SHA512: 62b0a4d5a3ca3b588bba79687e82d2ee7f6433f059d16223092a086906304dedbe37de1e41c6561454f72fcff1c45806ffa11ffb378a4ae5e680d3af40257cd1
+Installed-Size: 1723
+Depends: libc6 (>= 2.35), libgcc-s1 (>= 4.2), libsdl2-2.0-0 (>= 2.0.14), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
+Filename: pool/main/bimvok-games-football-team_1.0.0_i386.deb
+Size: 873156
+MD5sum: 0f30fee27bc54a456f5025093825c903
+SHA1: 94684c84cdf73a6064c27ac93233a586f2817e64
+SHA256: 5d1dbd0e8ba91f114f823a6e185c744ae9f8feb872b0f3a6d98b4deec46c8627
+SHA512: a47f5101fecbb0cadb06753f8bc1d995597561469f6ef8f4bf4c547b2fe9734f060100d886f531cc5ad8a4ef2472af0654eef259d4fe14ee5b8659ec015adba4
 Description: Football Team — Bimvok Games
  Jouez à onze contre onze face à l’ordinateur ou défiez un proche sur le même écran.
 
@@ -794,3 +794,4 @@ SHA256: 46e6c6ec88e633ffb37f10863caaf27207b09c813084fab0e5d7dce16ead11cb
 SHA512: 6add295e08802c3d96464cb2781ebc4067cf8d570ef9ae59340288877fd3678cd2b6d07d4c258c9dfbd7fe64f31634b7b00620fca2d8e066af429a96d7fbd033
 Description: Yam's — Bimvok Games
  Yam’s à cinq dés en solo, à deux sur le même PC ou contre l’ordinateur.
+
