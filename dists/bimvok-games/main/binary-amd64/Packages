@@ -171,20 +171,20 @@ Description: Échecs — Bimvok Games
 
 Package: bimvok-games-football-cars
 Architecture: amd64
-Version: 0.2.0
+Version: 1.0.0
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 1119
+Installed-Size: 1325
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 11)
-Filename: pool/main/bimvok-games-football-cars_0.2.0_amd64.deb
-Size: 449408
-MD5sum: 35044c1b4f50ba2528565156cdf5130b
-SHA1: bebbeabb6c1b8be9658daf826ca847d378a41552
-SHA256: d59a96960b9355ccd0f08c07007b65a9a6211b012234f5f9ddfe3b15cee308ed
-SHA512: 9c6f40b9b35ed3140f4d7abe897049dcdf04935bc0ebb6fd5f94793add467b4c381e75fff06c72917183670285224febf0b210ebc98e390d81c021841533379c
+Filename: pool/main/bimvok-games-football-cars_1.0.0_amd64.deb
+Size: 499324
+MD5sum: 657841006c6599b5360b60b63f7e4478
+SHA1: 519f201dbcb4f74c9d782342dc45758228f2096f
+SHA256: dd82309b7837c6fc6a334bcc7f2add3d65400e5248caddd0b54cd3b6213da1a9
+SHA512: 24f13fddfbe3c0d2ae3b59630bcf30ec19e215fbb358d9e57fe2e6b542a07e60b771f60c04a6b8d49b6728a755953f5092fa1f0d680da2f26ab54b5f43eb2ef8
 Description: Football cars — Bimvok Games
- Grimpez aux murs, volez au turbo et marquez en 3 contre 3. Jouez en solo, en duel ou en coopération.
+ Grimpez aux murs, volez au turbo et marquez en 3 contre 3. Jouez seul ou à deux, trois et quatre en local.
 
 Package: bimvok-games-football-team
 Architecture: amd64
