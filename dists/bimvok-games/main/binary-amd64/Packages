@@ -275,18 +275,18 @@ Description: Bimvok Games Launcher
 
 Package: bimvok-games-marine-engineer
 Architecture: amd64
-Version: 0.2.0
+Version: 0.3.0
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 2030
-Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libpng16-16t64 (>= 1.6.46), libsdl2-2.0-0 (>= 2.0.12), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 13.1)
-Filename: pool/main/bimvok-games-marine-engineer_0.2.0_amd64.deb
-Size: 764204
-MD5sum: 2255905194ca0c7779bf094c33376642
-SHA1: a6120dd7d2037bbbd9f18f1d6f2aedeab8aece00
-SHA256: 9c7705bbf1b05fcdcf9ced6c50e991e51afd6f28809611ef2f2d48015cffa69f
-SHA512: 94a9d818a0bd1665eb7f3b17d7b2fd63806c32ed838e5706a7062492798c9146695a3b67f67b8f5e87298a7bd0d5639245d95c3cf8897f9a61d6d27f541b7363
+Installed-Size: 2232
+Depends: libc6 (>= 2.29), libgcc-s1 (>= 3.0), libpng16-16 (>= 1.6.2-1), libsdl2-2.0-0 (>= 2.0.10), libsdl2-ttf-2.0-0 (>= 2.0.14), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 9)
+Filename: pool/main/bimvok-games-marine-engineer_0.3.0_amd64.deb
+Size: 810964
+MD5sum: 5c7c24f77017509f126aa148d0d552d7
+SHA1: e8c881268168dabb065b55d2b3153c6214487107
+SHA256: d4408f3f7fbc2cfb80eb0a0051cfa792df55b7bee8f8b6e2ff1aa43bdccbc6e0
+SHA512: 5d4a88988e42b61b90e6af976d53a934b3129bcdc5cffe5e5f8ffd76db8fad6646758eeca634893e09adc4ecc76a3b31f686c29a44ace7e923f2bc7e3878b563
 Description: Marine Engineer — Bimvok Games
  Prenez la barre, secourez des naufragés et inventez vos propres bateaux.
 
@@ -794,3 +794,4 @@ SHA256: b038e3b3a8ec6867e9641560e68fa797dc18019db0bf7b2763097d71832e5f55
 SHA512: 7f73845a13e6c2c58fe8fdc81daef5697cba07d93b90e05f394c8cc3bee479193c466f7ebb9768a5e9878123a100f987e70362ee8258027869c5528981de2953
 Description: Yam's — Bimvok Games
  Yam’s à cinq dés en solo, à deux sur le même PC ou contre l’ordinateur.
+
