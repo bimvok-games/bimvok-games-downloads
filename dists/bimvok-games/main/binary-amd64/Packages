@@ -258,18 +258,19 @@ Description: Kart Rush — Bimvok Games
 
 Package: bimvok-games-launcher
 Architecture: all
-Version: 0.1.16
+Version: 0.1.19
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 3946
+Installed-Size: 10097
 Depends: python3 (>= 3.8), python3-gi, gir1.2-gtk-3.0, ca-certificates, apt, dpkg, sudo
-Filename: pool/main/bimvok-games-launcher_0.1.16_all.deb
-Size: 3754468
-MD5sum: 4a52b4133541cd053b61dbd17aaa0e12
-SHA1: 61f11737a38c4c820086c138ecc68677e9807540
-SHA256: 04799ac0c25a41222846873dbfd4fc6f20b50763122d006a5495afc4b8d9fa72
-SHA512: 63522da9839b36706bae81b7be76c674768d0643d7780ad30d2900244d803b37b29b9b92f9a6e060daee0c18b8aeb7cf2ef286bcfb30e05a5e6a016c3134810e
+Suggests: bimvok-games-connect
+Filename: pool/main/bimvok-games-launcher_0.1.19_all.deb
+Size: 9913868
+MD5sum: 93ab88061e1962256b433e0678b687b6
+SHA1: 5d4d2a1690ca4d37cdef656f23e3b048f3cd1d8e
+SHA256: b37571efb25d21a72edcf87bdb929aca19225f3e041fa3906b0ca77fc3b35007
+SHA512: 5335208a33966fa94e65c3482f9d523c36c37f4aab2091663421c1c23a92278cc380934fc30f061b1dba4b7435f75e6ba85da6dd33dadaba592f9c030754faae
 Description: Bimvok Games Launcher
  Download and install games from the Bimvok Games catalogue.
 
@@ -794,4 +795,3 @@ SHA256: b038e3b3a8ec6867e9641560e68fa797dc18019db0bf7b2763097d71832e5f55
 SHA512: 7f73845a13e6c2c58fe8fdc81daef5697cba07d93b90e05f394c8cc3bee479193c466f7ebb9768a5e9878123a100f987e70362ee8258027869c5528981de2953
 Description: Yam's — Bimvok Games
  Yam’s à cinq dés en solo, à deux sur le même PC ou contre l’ordinateur.
-
