@@ -1,0 +1,16 @@
+#!/bin/sh
+# Bimvok Games Launcher
+install_launcher() (
+    set -eu
+    work=$(mktemp -d)
+    work=$(realpath "$work")
+    trap 'rm -rf -- "$work"' EXIT
+    trap 'exit 1' HUP INT TERM
+    cd "$work" || exit 1
+    curl -fsS --proto '=https' https://bimvok-games.github.io/bimvok-games-downloads/pool/main/bimvok-games-archive-keyring_1.0_all.deb -o keyring.deb
+    echo 'ba9ffb228b40bd900e380133ce406cd0f6d5b0da611922509b64da1996c6fc45  keyring.deb' | sha256sum -c -
+    sudo apt-get install -y ./keyring.deb
+    sudo apt-get update
+    sudo apt-get install -y bimvok-games-launcher
+)
+install_launcher </dev/null
