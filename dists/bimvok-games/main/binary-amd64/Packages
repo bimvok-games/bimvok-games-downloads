@@ -747,18 +747,18 @@ Description: Unicorn Hide & Seek — Bimvok Games
 
 Package: bimvok-games-valdergan
 Architecture: amd64
-Version: 0.6.0
+Version: 0.7.0
 Priority: optional
 Section: games
 Maintainer: Bimvok Games
-Installed-Size: 6343
-Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libsdl2-2.0-0 (>= 2.0.14), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 13.1)
-Filename: pool/main/bimvok-games-valdergan_0.6.0_amd64.deb
-Size: 2389680
-MD5sum: 5cce7dc09cfe5e94a89c09531e483cad
-SHA1: da40ebdf6a482fb7db4a55944a787cbbc00ecb8c
-SHA256: 1ff4f8787794a319d66a58c4d6bccfbc059beb3b3317059797138d63eef44035
-SHA512: b73d40969741f987253ebe41e5e6926496d6d7d70cedde5c9ae2423427c53955cf545f7024f96d5874f79fedb49ecd1c89d030692e735801b1e90e75f77120da
+Installed-Size: 10297
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libsdl2-2.0-0 (>= 2.0.14), libsdl2-ttf-2.0-0 (>= 2.0.15), libsqlite3-0 (>= 3.24.0), libstdc++6 (>= 13.1), zlib1g (>= 1:1.1.4)
+Filename: pool/main/bimvok-games-valdergan_0.7.0_amd64.deb
+Size: 5611612
+MD5sum: 40d812de16ebde90893132e60cc2f376
+SHA1: 1b520a1e000b395e1dcc1ab82fbdd189263d85bb
+SHA256: f6939c093b84156554454a4a250037b2c2364454446c7dd37c4f3f0a3bae6f55
+SHA512: dddeb6ed18e99505e225e21e516edfa44bcb995f168c69205e5ac1cbc3e6f2b811d52d43f0ae115af65b04105e3d8aeb562187d816167277aaee2fec4b55f8c4
 Description: Valdergan — Bimvok Games
  Bâtissez vos bases et explorez une île en 3D, à pied ou à bord de 14 véhicules.
 
